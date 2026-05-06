@@ -1,5 +1,4 @@
 import { defineStore } from 'pinia'
-import axios from 'axios'
 import http from '@/api/http'
 import { ElMessage } from 'element-plus'
 
@@ -88,36 +87,26 @@ export const useUserStore = defineStore('user', {
       }
     },
 
-    // 登录
     async login(credentials) {
-      try {
-        const result = await http.post('/api/user/account/login', credentials)
-        if (result.data.code === 200) {
-          const token = result.data.data.token
-          localStorage.setItem('teri_token', token)
-          await this.getPersonalInfo()
-          return result.data
-        } else {
-          ElMessage.error(result.data.message || '登录失败')
-          throw new Error(result.data.message)
-        }
-      } catch (error) {
-        throw error
+      const result = await http.post('/api/user/account/login', credentials)
+      if (result.data.code === 200) {
+        const token = result.data.data.token
+        localStorage.setItem('teri_token', token)
+        await this.getPersonalInfo()
+        return result.data
+      } else {
+        ElMessage.error(result.data.message || '登录失败')
+        throw new Error(result.data.message)
       }
     },
 
-    // 注册
     async register(userData) {
-      try {
-        const result = await http.post('/api/user/account/register', userData)
-        if (result.data.code === 200) {
-          return result.data
-        } else {
-          ElMessage.error(result.data.message || '注册失败')
-          throw new Error(result.data.message)
-        }
-      } catch (error) {
-        throw error
+      const result = await http.post('/api/user/account/register', userData)
+      if (result.data.code === 200) {
+        return result.data
+      } else {
+        ElMessage.error(result.data.message || '注册失败')
+        throw new Error(result.data.message)
       }
     },
 

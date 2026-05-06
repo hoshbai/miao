@@ -39,16 +39,6 @@
                     </div>
                 </div>
             </div>
-            <!-- 专栏 -->
-            <div class="section article">
-                <h3 class="section-title">
-                    <span class="t" @click="$router.push(`/space/${uid}/article`)">{{ userStore.user.uid === uid ? '我' : 'TA' }}的专栏</span>
-                    <span class="count">{{ 0 }}</span>
-                </h3>
-                <div class="article-content">
-                    
-                </div>
-            </div>
             <!-- 收藏夹 -->
             <div class="section fav">
                 <h3 class="section-title">
@@ -309,7 +299,7 @@ ol, ul {
     transition: color .2s ease, background-color .2s ease;
 }
 
-.video .t:hover, .article .t:hover, .fav .t:hover {
+.video .t:hover, .fav .t:hover {
     cursor: pointer;
     color: var(--brand_pink);
 }

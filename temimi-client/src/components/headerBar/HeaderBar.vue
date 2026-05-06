@@ -19,25 +19,6 @@
                 <i class="iconfont icon-dianshi"></i>
                 <span>首页</span>
             </div>
-            <div class="default-entry" @click="noPage">
-                <span>番剧</span>
-            </div>
-            <div class="default-entry" @click="noPage">
-                <span>漫画</span>
-            </div>
-            <div class="default-entry" @click="noPage">
-                <span>直播</span>
-            </div>
-            <div class="default-entry" @click="noPage">
-                <span>游戏中心</span>
-            </div>
-            <div class="default-entry" @click="noPage">
-                <span>会员购</span>
-            </div>
-            <div class="download-entry" @click="noPage" v-if="!isFixHeaderBar">
-                <i class="iconfont icon-xiazai"></i>
-                <span>下载客户端</span>
-            </div>
         </div>
         <!-- 中间 -->
         <div class="center-search-container" :style="isShowSearchInput ? '' : 'display: none;'">
@@ -101,7 +82,8 @@
                             <i class="iconfont icon-xiajiantou"></i>
                         </div>
                     </div>
-                    <div class="trending" v-if="searchInput == ''">
+                    <!-- 热搜部分已注释 -->
+                    <!-- <div class="trending" v-if="searchInput == ''">
                         <div class="header">
                             <div class="title">Temimi热搜</div>
                         </div>
@@ -151,7 +133,7 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
                     <div class="suggestions" v-if="searchInput != ''">
                         <div class="suggest-item"
                             v-for="(item, index) in matchingWord"
@@ -187,7 +169,6 @@
                             <div class="vip-tag" v-if="user.vip !== 0">
                                 {{ user.vip === 1 ? '月度' : user.vip === 2 ? '季度' : '年度' }}大会员
                             </div>
-                            <VLevel class="level" :level="handleLevel(user.exp)" :size="12"></VLevel>
                             <div class="gender female" v-if="user.gender == 0"><el-icon size="12"><Female /></el-icon></div>
                             <div class="gender male" v-if="user.gender == 1"><el-icon size="12"><Male /></el-icon></div>
                         </div>
@@ -229,12 +210,6 @@
                             <span>退出登录</span>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="vip-wrap">
-                <div class="right-entry--outside" @click="noPage">
-                    <i class="iconfont icon-huiyuan1"></i>
-                    <span>大会员</span>
                 </div>
             </div>
             <div class="v-popover-wrap">
@@ -380,11 +355,10 @@
     let outTimer;
     import VPopover from '@/components/common/VPopover.vue';
     import LoginRegister from '../loginRegister/LoginRegister.vue';
-    import VLevel from '@/components/common/UserCard/VLevel.vue';
     import FavoritePopover from './FavoritePopover.vue';
     import HistoryPopover from './HistoryPopover.vue';
     import { ElMessage } from 'element-plus';
-    import { handleNum, handleLevel, highlightKeyword, formatCoins } from '@/utils/utils.js';
+    import { handleNum, highlightKeyword, formatCoins } from '@/utils/utils.js';
     import { useUserStore } from '@/stores/user';
     import { useVideoStore } from '@/stores/video';
 
@@ -393,7 +367,6 @@
         components: {
             VPopover,
             LoginRegister,
-            VLevel,
             FavoritePopover,
             HistoryPopover,
         },
@@ -613,11 +586,6 @@
                 return formatCoins(coins);
             },
 
-            // 计算用户等级
-            handleLevel(exp) {
-                return handleLevel(exp);
-            },
-
             // 高亮关键词
             highlightKeyword(text) {
                 return highlightKeyword(this.searchInput, text);
@@ -722,24 +690,11 @@
     transform: rotate(180deg) !important;
 }
 
-.default-entry span {
-    display: inline-block;
-    position: relative;
-}
-
-.download-entry {
-    margin-left: 10px;
-}
-
-.slide-down .entry-title,
-.slide-down .default-entry,
-.slide-down .download-entry {
+.slide-down .entry-title {
     color: var(--text1);
 }
 
-.entry-title,
-.default-entry,
-.download-entry {
+.entry-title {
     height: 64px;
     line-height: 64px;
     color: #fff;
@@ -748,7 +703,7 @@
     margin-right: 15px;
 }
 
-.icon-dianshi, .icon-xiazai {
+.icon-dianshi {
     margin-right: 5px;
     font-size: 18px;
 }
@@ -767,7 +722,7 @@
     position: relative;
     margin: 0 auto;
     min-width: 181px;
-    max-width: 500px;
+    max-width: 350px;
 }
 
 .is-focus #nav-searchform {
@@ -1080,6 +1035,7 @@
     position: relative;
     box-sizing: content-box;
     padding-right: 10px;
+    margin-right: 20px;
     width: 40px;
     height: 40px;
     cursor: pointer;
@@ -1255,10 +1211,6 @@
     font-size: 12px;
     margin-right: 10px;
     line-height: 14px;
-}
-
-.level {
-    margin-right: 10px;
 }
 
 .coins {
@@ -1532,7 +1484,7 @@
   }
 }
 
-.default-entry:hover span, .right-entry--outside:hover .iconfont {
+.right-entry--outside:hover .iconfont {
     animation: jump 0.3s; /* 应用跳动动画效果 */
 }
 </style>

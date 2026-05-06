@@ -47,32 +47,6 @@
             </div>
             <div class="aside-middle">
                 <el-menu :default-openeds="defOpenMenu" :default-active="active" class="nav-menu" :router="true">
-                    <el-menu-item index="/home">
-                        <i class="iconfont icon-shouye1"></i>
-                        <span>首页</span>
-                    </el-menu-item>
-                    <el-sub-menu index="/content">
-                        <template #title>
-                            <i class="iconfont icon-caidan"></i>
-                            <span>内容管理</span>
-                        </template>
-                        <el-menu-item index="/content/carousel">
-                            <i class="iconfont icon-lunbotu"></i>
-                            <span>轮播图管理</span>
-                        </el-menu-item>
-                        <el-menu-item index="/content/hot-search">
-                            <i class="iconfont icon-resou"></i>
-                            <span>热搜管理</span>
-                        </el-menu-item>
-                        <el-menu-item index="/content/ranking">
-                            <i class="iconfont icon-paihang"></i>
-                            <span>排行管理</span>
-                        </el-menu-item>
-                        <el-menu-item index="/content/tag">
-                            <i class="iconfont icon-biaoqian"></i>
-                            <span>标签管理</span>
-                        </el-menu-item>
-                    </el-sub-menu>
                     <el-sub-menu index="/review">
                         <template #title>
                             <i class="iconfont icon-caidan"></i>
@@ -81,18 +55,6 @@
                         <el-menu-item index="/review/video">
                             <i class="iconfont icon-shipinshenhe"></i>
                             <span>视频审核</span>
-                        </el-menu-item>
-                        <el-menu-item index="/review/article">
-                            <i class="iconfont icon-wenzhang"></i>
-                            <span>文章审核</span>
-                        </el-menu-item>
-                        <el-menu-item index="/review/avatar">
-                            <i class="iconfont icon-touxiang"></i>
-                            <span>头像审核</span>
-                        </el-menu-item>
-                        <el-menu-item index="/review/dynamic">
-                            <i class="iconfont icon-dongtai"></i>
-                            <span>动态审核</span>
                         </el-menu-item>
                     </el-sub-menu>
                     <el-sub-menu index="/system">
@@ -103,10 +65,6 @@
                         <el-menu-item index="/system/user">
                             <i class="iconfont icon-yonghuguanli"></i>
                             <span>用户管理</span>
-                        </el-menu-item>
-                        <el-menu-item index="/system/role">
-                            <i class="iconfont icon-guanliyuan"></i>
-                            <span>角色管理(超管专属)</span>
                         </el-menu-item>
                     </el-sub-menu>
                 </el-menu>
@@ -154,9 +112,8 @@ export default {
             maskingDisplay: "none",
             maskingOpacity: 0,
             active: "", // 侧栏活动项
-            path: ["/home", "/content/carousel", "/content/hot-search", "/content/ranking", "/review/video",
-            "/review/article", "/review/avatar", "/review/dynamic", "/system/role", "/system/user"],   // 用于判断当前活动页
-            defOpenMenu: ["/content", "/review", "/system"],    // 默认展开的子菜单
+            path: ["/review/video", "/review/video/detail", "/system/user"],   // 用于判断当前活动页
+            defOpenMenu: ["/review", "/system"],    // 默认展开的子菜单
         }
     },
     computed: {

@@ -49,13 +49,6 @@
                     <div class="player-top-wrap">
                         <div class="player-top-left">
                             <div class="player-title">{{ title }}</div>
-                            <div v-if="user.uid">
-                                <div class="player-follow" @mouseenter="showCtrlAlweys">
-                                    <img class="player-follow-face" :src="user.avatar_url" alt="">
-                                    <svg t="1700578364917" class="icon player-follow-icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="3687" width="12" height="12"><path d="M512 972.8a51.2 51.2 0 0 1-51.2-51.2V102.4a51.2 51.2 0 0 1 102.4 0v819.2a51.2 51.2 0 0 1-51.2 51.2z" p-id="3688" fill="#FFFFFF"></path><path d="M921.6 512H102.4" fill="#FFFFFF" p-id="3689"></path><path d="M921.6 563.2H102.4a51.2 51.2 0 0 1 0-102.4h819.2a51.2 51.2 0 0 1 0 102.4z" p-id="3690" fill="#FFFFFF"></path></svg>
-                                    <span class="player-follow-text">关注</span>
-                                </div>
-                            </div>                            
                         </div>
                     </div>
                     <!-- 控制器 -->
@@ -1738,62 +1731,6 @@ export default {
 
 .player-video-area[data-screen=normal] .player-title {
     display: none;
-}
-
-.player-follow {
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    -webkit-box-flex: 0;
-    align-items: center;
-    background-color: rgba(0,0,0,.4);
-    border-radius: 26px;
-    cursor: pointer;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -ms-flex: 0;
-    flex: 0;
-    font-size: 12px;
-    font-weight: 400;
-    height: 32px;
-    line-height: 32px;
-    margin-bottom: 8px;
-    pointer-events: all;
-    text-align: center;
-    width: 89px;
-    z-index: 2;
-}
-
-.player-follow:hover {
-    background-color: rgba(0,0,0,.6);
-}
-
-.player-follow-face {
-    -webkit-box-flex: 0;
-    border-radius: 50%;
-    -ms-flex: none;
-    flex: none;
-    height: 24px;
-    margin-left: 4px;
-    vertical-align: bottom;
-    width: 24px;
-}
-
-.player-follow-icon {
-    -webkit-box-flex: 0;
-    -ms-flex: none;
-    flex: none;
-    height: 12px;
-    line-height: 12px;
-    margin-left: 8px;
-    width: 12px;
-}
-
-.player-follow-text {
-    -webkit-box-flex: 0;
-    -ms-flex: none;
-    flex: none;
-    margin-left: 5px;
 }
 
 .player-control-wrap {

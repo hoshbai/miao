@@ -10,7 +10,7 @@
                         <el-input type="text" class="input" v-model="usernameLogin" placeholder="请输入账号" />
                         <el-input type="password" show-password class="input" v-model="passwordLogin" placeholder="请输入密码" />
                         <div class="submit" @click="submitLogin">登&nbsp;录</div>
-                        <div class="tips">登录即代表你同意我们的<span class="agreement">用户协议</span></div>
+                        <!-- <div class="tips">登录即代表你同意我们的<span class="agreement">用户协议</span></div> -->
                     </div>
                 </el-tab-pane>
                 <el-tab-pane label="注册" lazy>

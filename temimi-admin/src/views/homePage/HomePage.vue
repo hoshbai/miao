@@ -77,10 +77,7 @@
                             <i class="iconfont icon-shipinshenhe"></i>
                             <span>视频审核</span>
                         </div>
-                        <div class="action-card" @click="$router.push('/review/article')">
-                            <i class="iconfont icon-wenzhang"></i>
-                            <span>文章审核</span>
-                        </div>
+
                         <div class="action-card" @click="$router.push('/review/avatar')">
                             <i class="iconfont icon-touxiang"></i>
                             <span>头像审核</span>
@@ -171,7 +168,7 @@ export default {
                 this.recentPending = [];
             }
         },
-        goToReview(status) {
+        goToReview() {
             this.$router.push('/review/video');
         },
         openVideoDetail(vid) {

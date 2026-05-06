@@ -2,11 +2,8 @@
     <div class="history-popover">
         <!-- 顶部标签栏 -->
         <div class="history-tabs">
-            <div class="tab-item" :class="{ active: activeTab === 'video' }" @click="activeTab = 'video'">
+            <div class="tab-item active">
                 <span>视频</span>
-            </div>
-            <div class="tab-item" :class="{ active: activeTab === 'article' }" @click="noPage">
-                <span>专栏</span>
             </div>
         </div>
         <!-- 视频列表 -->
@@ -51,7 +48,6 @@
 <script>
 import { useUserStore } from '@/stores/user';
 import { handleTime } from '@/utils/utils.js';
-import { ElMessage } from 'element-plus';
 
 export default {
     name: "HistoryPopover",
@@ -62,8 +58,7 @@ export default {
     data() {
         return {
             historyList: [],
-            loading: false,
-            activeTab: 'video'
+            loading: false
         }
     },
     computed: {
@@ -160,9 +155,6 @@ export default {
                 window.open(`/space/${this.user.uid}/history`, '_blank');
             }
         },
-        noPage() {
-            ElMessage.warning("该功能暂未开放");
-        }
     },
     mounted() {
         this.fetchHistory();

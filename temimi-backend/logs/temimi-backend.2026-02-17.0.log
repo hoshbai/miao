@@ -1,0 +1,502 @@
+2026-02-17 10:07:28.037 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-17 10:07:28.099 [restartedMain] INFO  com.temimi.BackendApplication - Starting BackendApplication using Java 17.0.15 with PID 19328 (E:\temimi\temimi-backend\target\classes started by bai in E:\temimi\temimi-backend)
+2026-02-17 10:07:28.100 [restartedMain] DEBUG com.temimi.BackendApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-02-17 10:07:28.101 [restartedMain] INFO  com.temimi.BackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-17 10:07:28.148 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-17 10:07:28.148 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\CategoryMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\ChatDetailedMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\ChatMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\CoinTransactionMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\CommentMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\DanmuMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\DynamicLikeMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\DynamicMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\FavoriteMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\FavoriteVideoMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\MessageMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\MsgUnreadMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\UserCommentLikeMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\UserDailyLoginMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\UserFollowMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\UserMapper.class]
+2026-02-17 10:07:28.898 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\UserVideoMapper.class]
+2026-02-17 10:07:28.899 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\VideoCollectMilestoneMapper.class]
+2026-02-17 10:07:28.899 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\VideoMapper.class]
+2026-02-17 10:07:28.899 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Identified candidate component class: file [E:\temimi\temimi-backend\target\classes\com\temimi\mapper\VideoStatsMapper.class]
+2026-02-17 10:07:28.900 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'categoryMapper' and 'com.temimi.mapper.CategoryMapper' mapperInterface
+2026-02-17 10:07:28.901 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'categoryMapper'.
+2026-02-17 10:07:28.903 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'chatDetailedMapper' and 'com.temimi.mapper.ChatDetailedMapper' mapperInterface
+2026-02-17 10:07:28.903 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'chatDetailedMapper'.
+2026-02-17 10:07:28.903 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'chatMapper' and 'com.temimi.mapper.ChatMapper' mapperInterface
+2026-02-17 10:07:28.903 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'chatMapper'.
+2026-02-17 10:07:28.903 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'coinTransactionMapper' and 'com.temimi.mapper.CoinTransactionMapper' mapperInterface
+2026-02-17 10:07:28.904 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'coinTransactionMapper'.
+2026-02-17 10:07:28.904 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'commentMapper' and 'com.temimi.mapper.CommentMapper' mapperInterface
+2026-02-17 10:07:28.904 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'commentMapper'.
+2026-02-17 10:07:28.904 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'danmuMapper' and 'com.temimi.mapper.DanmuMapper' mapperInterface
+2026-02-17 10:07:28.904 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'danmuMapper'.
+2026-02-17 10:07:28.905 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dynamicLikeMapper' and 'com.temimi.mapper.DynamicLikeMapper' mapperInterface
+2026-02-17 10:07:28.905 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dynamicLikeMapper'.
+2026-02-17 10:07:28.905 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'dynamicMapper' and 'com.temimi.mapper.DynamicMapper' mapperInterface
+2026-02-17 10:07:28.905 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'dynamicMapper'.
+2026-02-17 10:07:28.905 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'favoriteMapper' and 'com.temimi.mapper.FavoriteMapper' mapperInterface
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'favoriteMapper'.
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'favoriteVideoMapper' and 'com.temimi.mapper.FavoriteVideoMapper' mapperInterface
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'favoriteVideoMapper'.
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'messageMapper' and 'com.temimi.mapper.MessageMapper' mapperInterface
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'messageMapper'.
+2026-02-17 10:07:28.906 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'msgUnreadMapper' and 'com.temimi.mapper.MsgUnreadMapper' mapperInterface
+2026-02-17 10:07:28.907 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'msgUnreadMapper'.
+2026-02-17 10:07:28.907 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userCommentLikeMapper' and 'com.temimi.mapper.UserCommentLikeMapper' mapperInterface
+2026-02-17 10:07:28.907 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userCommentLikeMapper'.
+2026-02-17 10:07:28.907 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userDailyLoginMapper' and 'com.temimi.mapper.UserDailyLoginMapper' mapperInterface
+2026-02-17 10:07:28.907 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userDailyLoginMapper'.
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userFollowMapper' and 'com.temimi.mapper.UserFollowMapper' mapperInterface
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userFollowMapper'.
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userMapper' and 'com.temimi.mapper.UserMapper' mapperInterface
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userMapper'.
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'userVideoMapper' and 'com.temimi.mapper.UserVideoMapper' mapperInterface
+2026-02-17 10:07:28.908 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'userVideoMapper'.
+2026-02-17 10:07:28.909 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'videoCollectMilestoneMapper' and 'com.temimi.mapper.VideoCollectMilestoneMapper' mapperInterface
+2026-02-17 10:07:28.909 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'videoCollectMilestoneMapper'.
+2026-02-17 10:07:28.909 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'videoMapper' and 'com.temimi.mapper.VideoMapper' mapperInterface
+2026-02-17 10:07:28.909 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'videoMapper'.
+2026-02-17 10:07:28.909 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Creating MapperFactoryBean with name 'videoStatsMapper' and 'com.temimi.mapper.VideoStatsMapper' mapperInterface
+2026-02-17 10:07:28.910 [restartedMain] DEBUG o.m.s.mapper.ClassPathMapperScanner - Enabling autowire by type for MapperFactoryBean with name 'videoStatsMapper'.
+2026-02-17 10:07:29.385 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-17 10:07:29.395 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-17 10:07:29.396 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-17 10:07:29.397 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-17 10:07:29.449 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-17 10:07:29.449 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1301 ms
+2026-02-17 10:07:29.495 [restartedMain] DEBUG c.t.c.JwtAuthenticationTokenFilter - Filter 'jwtAuthenticationTokenFilter' configured for use
+2026-02-17 10:07:30.023 [restartedMain] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.temimi.model.entity.Category".
+2026-02-17 10:07:30.023 [restartedMain] WARN  c.b.m.c.injector.DefaultSqlInjector - class com.temimi.model.entity.Category ,Not found @TableId annotation, Cannot use Mybatis-Plus 'xxById' Method.
+2026-02-17 10:07:30.557 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-02-17 10:07:30.588 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-17 10:07:30.605 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-02-17 10:07:30.613 [restartedMain] INFO  com.temimi.BackendApplication - Started BackendApplication in 3.051 seconds (process running for 3.73)
+2026-02-17 10:07:48.731 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-17 10:07:48.732 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-17 10:07:48.733 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-17 10:07:48.741 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/category/all
+2026-02-17 10:07:48.741 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:48.800 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:48.809 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@772c2832] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:48.917 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-17 10:07:49.201 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4dc48017
+2026-02-17 10:07:49.205 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-17 10:07:49.211 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1519182809 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:49.330 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@772c2832]
+2026-02-17 10:07:49.911 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/list
+2026-02-17 10:07:49.912 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:49.929 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:49.929 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b1dc5a8] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:49.965 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /covers/5f23cafeb1f907549cb99907e1232075.jpg
+2026-02-17 10:07:49.966 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:50.012 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1886200451 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.036 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b1dc5a8]
+2026-02-17 10:07:50.037 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.038 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6e8fec88] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.038 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1245766906 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.045 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6e8fec88]
+2026-02-17 10:07:50.045 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.045 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7c55042f] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.046 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1840209025 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.053 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7c55042f]
+2026-02-17 10:07:50.058 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.059 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@766a4a8b] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.059 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1847513701 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.065 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@766a4a8b]
+2026-02-17 10:07:50.066 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.066 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78423de0] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.066 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@545848403 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.071 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78423de0]
+2026-02-17 10:07:50.071 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.071 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d0cb960] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.073 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1206258572 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.076 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d0cb960]
+2026-02-17 10:07:50.076 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.077 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@a7a67c6] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.077 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1917126736 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.080 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@a7a67c6]
+2026-02-17 10:07:50.080 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.081 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@191339df] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.081 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1074674028 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.083 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@191339df]
+2026-02-17 10:07:50.084 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.084 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5927252f] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.085 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1509569045 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.087 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5927252f]
+2026-02-17 10:07:50.087 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.088 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6faf98bd] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.088 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@264361530 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.091 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6faf98bd]
+2026-02-17 10:07:50.093 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.093 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a18cceb] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.093 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@165791077 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.096 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a18cceb]
+2026-02-17 10:07:50.097 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.097 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d79a206] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.097 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1089970774 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.099 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d79a206]
+2026-02-17 10:07:50.100 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:50.100 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35ad8d8] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:50.101 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@625588587 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:50.104 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35ad8d8]
+2026-02-17 10:07:50.138 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /covers/9db7c553428703c33a53f9a0e1a118cd.jpg
+2026-02-17 10:07:50.138 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /covers/ed6b0feb6120b8a9d565898713697eae.jpg
+2026-02-17 10:07:50.139 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:50.139 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:56.691 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/category/all
+2026-02-17 10:07:56.691 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:56.692 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:56.692 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@73dd7210] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:56.696 [http-nio-8080-exec-4] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1009227808 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:56.711 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@73dd7210]
+2026-02-17 10:07:57.411 [http-nio-8080-exec-8] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /ws/danmu/13
+2026-02-17 10:07:57.411 [http-nio-8080-exec-8] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.470 [http-nio-8080-exec-8] INFO  c.t.handler.DanmuWebSocketHandler - 弹幕WebSocket连接建立，路径: /ws/danmu/13
+2026-02-17 10:07:57.471 [http-nio-8080-exec-8] INFO  c.t.handler.DanmuWebSocketHandler - 用户加入视频 13 的弹幕池
+2026-02-17 10:07:57.477 [http-nio-8080-exec-8] INFO  c.t.handler.DanmuWebSocketHandler - 视频 13 当前观看人数: 1
+2026-02-17 10:07:57.553 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/detail/13
+2026-02-17 10:07:57.553 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.554 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.555 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2d1e730d] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.556 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@918954486 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.559 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2d1e730d]
+2026-02-17 10:07:57.560 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.560 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5aa481a5] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.560 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1980577257 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.562 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5aa481a5]
+2026-02-17 10:07:57.562 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.563 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@45342c5a] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.563 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1004745968 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.565 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@45342c5a]
+2026-02-17 10:07:57.565 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.566 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2782e20e] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.566 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1135631448 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.568 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2782e20e]
+2026-02-17 10:07:57.737 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/comment/get
+2026-02-17 10:07:57.737 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.739 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.739 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d5a1d05] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.748 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@532641665 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.756 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d5a1d05]
+2026-02-17 10:07:57.757 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.758 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3392dc91] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.758 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/danmu/13
+2026-02-17 10:07:57.758 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1823535288 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.758 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:07:57.759 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/danmu/13
+2026-02-17 10:07:57.760 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/comment/get-up-like
+2026-02-17 10:07:57.761 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.763 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3392dc91]
+2026-02-17 10:07:57.765 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.765 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6611d869] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.766 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1128457838 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.767 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6611d869]
+2026-02-17 10:07:57.780 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /avatars/avatar_14_1761195611161.jpg
+2026-02-17 10:07:57.781 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.798 [http-nio-8080-exec-10] WARN  com.temimi.util.JwtUtil - JWT Token格式错误: JWT strings must contain exactly 2 period characters. Found: 0
+2026-02-17 10:07:57.798 [http-nio-8080-exec-10] WARN  c.t.c.JwtAuthenticationTokenFilter - JWT Token验证失败: Token格式错误
+2026-02-17 10:07:57.884 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /videos/9db7c553428703c33a53f9a0e1a118cd.mp4
+2026-02-17 10:07:57.884 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.884 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/list
+2026-02-17 10:07:57.885 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:57.886 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:57.886 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@743c0753] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:57.892 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@770540481 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:57.893 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@743c0753]
+2026-02-17 10:07:57.909 [http-nio-8080-exec-7] DEBUG c.t.handler.GlobalExceptionHandler - 客户端连接中断: /videos/9db7c553428703c33a53f9a0e1a118cd.mp4 (正常现象)
+2026-02-17 10:07:57.910 [http-nio-8080-exec-7] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.apache.catalina.connector.ClientAbortException: java.io.IOException: Connection reset by peer]
+2026-02-17 10:07:58.115 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/list
+2026-02-17 10:07:58.116 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:58.116 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:07:58.116 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4107d3ff] was not registered for synchronization because synchronization is not active
+2026-02-17 10:07:58.120 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1275050127 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:07:58.122 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4107d3ff]
+2026-02-17 10:07:58.206 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /videos/9db7c553428703c33a53f9a0e1a118cd.mp4
+2026-02-17 10:07:58.206 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:58.231 [http-nio-8080-exec-8] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /videos/9db7c553428703c33a53f9a0e1a118cd.mp4
+2026-02-17 10:07:58.231 [http-nio-8080-exec-8] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:07:59.612 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/search/word/get
+2026-02-17 10:07:59.612 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:08:04.903 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/user/account/login
+2026-02-17 10:08:04.903 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: true
+2026-02-17 10:08:04.999 [http-nio-8080-exec-1] INFO  c.t.c.user.UserAccountController - 用户尝试登录, username: nini
+2026-02-17 10:08:05.000 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.000 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1ef21e78] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.000 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1583619508 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.002 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1ef21e78]
+2026-02-17 10:08:05.100 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.100 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.103 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@794003564 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:05.111 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.111 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70] from current transaction
+2026-02-17 10:08:05.120 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.120 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70] from current transaction
+2026-02-17 10:08:05.122 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.123 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70] from current transaction
+2026-02-17 10:08:05.130 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.131 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70] from current transaction
+2026-02-17 10:08:05.138 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.139 [http-nio-8080-exec-1] INFO  c.t.service.impl.CoinServiceImpl - 用户 14 获得每日登录奖励 1 硬币
+2026-02-17 10:08:05.140 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70] from current transaction
+2026-02-17 10:08:05.152 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.153 [http-nio-8080-exec-1] INFO  c.t.s.i.SystemNotificationServiceImpl - 发送每日登录奖励通知给用户 14
+2026-02-17 10:08:05.154 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.155 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.155 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d710c70]
+2026-02-17 10:08:05.161 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.162 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@771a0fff]
+2026-02-17 10:08:05.162 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@767264525 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:05.165 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@771a0fff]
+2026-02-17 10:08:05.165 [http-nio-8080-exec-1] DEBUG c.t.s.impl.UserDailyLoginServiceImpl - 用户 14 今天已经登录过，不重复奖励
+2026-02-17 10:08:05.166 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@771a0fff]
+2026-02-17 10:08:05.166 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@771a0fff]
+2026-02-17 10:08:05.166 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@771a0fff]
+2026-02-17 10:08:05.183 [http-nio-8080-exec-1] INFO  c.t.c.user.UserAccountController - 用户登录成功, uid: 14, username: nini, 今日奖励: false
+2026-02-17 10:08:05.506 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/user/personal/info
+2026-02-17 10:08:05.507 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:05.507 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/user/personal/info
+2026-02-17 10:08:05.527 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:05.531 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.531 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3bf4ba30] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.531 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1240011050 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.533 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3bf4ba30]
+2026-02-17 10:08:05.533 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.533 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35920e42] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.534 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@732497914 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.538 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35920e42]
+2026-02-17 10:08:05.539 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.540 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1bffc64f] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.540 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1043999596 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.542 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1bffc64f]
+2026-02-17 10:08:05.859 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/play/user
+2026-02-17 10:08:05.859 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:05.859 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/video/play/user
+2026-02-17 10:08:05.859 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/coin/check-today-login
+2026-02-17 10:08:05.859 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/favorite/list
+2026-02-17 10:08:05.859 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/user-history
+2026-02-17 10:08:05.860 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:05.860 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:05.860 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:05.860 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/coin/check-today-login
+2026-02-17 10:08:05.860 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/favorite/list
+2026-02-17 10:08:05.860 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/video/user-history
+2026-02-17 10:08:05.864 [http-nio-8080-exec-3] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:05.871 [http-nio-8080-exec-10] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:05.872 [http-nio-8080-exec-7] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:05.872 [http-nio-8080-exec-10] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.873 [http-nio-8080-exec-10] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4cd3573f] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.874 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.874 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20bade85] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.874 [http-nio-8080-exec-10] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@606287713 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.876 [http-nio-8080-exec-2] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:05.876 [http-nio-8080-exec-10] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4cd3573f]
+2026-02-17 10:08:05.877 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.878 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51a003dc] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.878 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@378442125 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.879 [http-nio-8080-exec-2] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1751715556 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.885 [http-nio-8080-exec-2] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51a003dc]
+2026-02-17 10:08:05.885 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20bade85]
+2026-02-17 10:08:05.886 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.886 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7397d9c2] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.886 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1126435438 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.888 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7397d9c2]
+2026-02-17 10:08:05.890 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.891 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26285b57] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.891 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1799147417 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.894 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26285b57]
+2026-02-17 10:08:05.894 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.895 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@65650932] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.896 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@729566699 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.899 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@65650932]
+2026-02-17 10:08:05.904 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.904 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@29be019e] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.904 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@745067175 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.906 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@29be019e]
+2026-02-17 10:08:05.906 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.906 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35ae3d1e] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.906 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1816488132 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.908 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@35ae3d1e]
+2026-02-17 10:08:05.908 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.909 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d81281] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.909 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1079679433 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.911 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d81281]
+2026-02-17 10:08:05.911 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.912 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@124962d6] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.912 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1455502852 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.912 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.912 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69e6778c] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.913 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@124962d6]
+2026-02-17 10:08:05.913 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.913 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@337c0778] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.913 [http-nio-8080-exec-3] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@2145809274 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.914 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1786416147 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.915 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69e6778c]
+2026-02-17 10:08:05.915 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@337c0778]
+2026-02-17 10:08:05.915 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.915 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7c12b679] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.915 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@797325636 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.915 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.915 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@149eb5c3] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.916 [http-nio-8080-exec-3] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1479506313 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.917 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7c12b679]
+2026-02-17 10:08:05.917 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@149eb5c3]
+2026-02-17 10:08:05.917 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.917 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.918 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@376d0fa6] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.918 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d6504f] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.918 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1788776242 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.920 [http-nio-8080-exec-3] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1446810661 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:05.920 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d6504f]
+2026-02-17 10:08:05.920 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.920 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@747b44bc] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.920 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1167996500 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.921 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@747b44bc]
+2026-02-17 10:08:05.922 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.922 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@49009fbd] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:05.922 [http-nio-8080-exec-7] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1743813765 wrapping com.mysql.cj.jdbc.ConnectionImpl@29331873] will not be managed by Spring
+2026-02-17 10:08:05.922 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@376d0fa6]
+2026-02-17 10:08:05.923 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:05.923 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:05.923 [http-nio-8080-exec-7] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@49009fbd]
+2026-02-17 10:08:05.924 [http-nio-8080-exec-3] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@371433673 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:05.925 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:05.926 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520] from current transaction
+2026-02-17 10:08:05.935 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:05.935 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:05.935 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:05.935 [http-nio-8080-exec-3] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7b43a520]
+2026-02-17 10:08:06.199 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/favorite/16/videos
+2026-02-17 10:08:06.199 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:06.199 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/favorite/16/videos
+2026-02-17 10:08:06.204 [http-nio-8080-exec-6] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:06.205 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:06.206 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@87d4ad6] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:06.206 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1874459109 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:06.207 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@87d4ad6]
+2026-02-17 10:08:06.208 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:06.208 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4e4b4af5] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:06.208 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1855845384 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:06.213 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4e4b4af5]
+2026-02-17 10:08:06.214 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:06.214 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3e160b7] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:06.224 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@690018271 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:06.227 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3e160b7]
+2026-02-17 10:08:06.227 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:06.227 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42f73838] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:06.228 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@67720892 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:06.229 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42f73838]
+2026-02-17 10:08:06.229 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:06.230 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@29f998a6] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:06.230 [http-nio-8080-exec-6] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1387545433 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:06.232 [http-nio-8080-exec-6] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@29f998a6]
+2026-02-17 10:08:07.581 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/love-or-not
+2026-02-17 10:08:07.581 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:07.581 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/video/love-or-not
+2026-02-17 10:08:07.585 [http-nio-8080-exec-4] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:07.593 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:07.594 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@546ab982] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:07.595 [http-nio-8080-exec-4] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1761508274 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:07.596 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@546ab982]
+2026-02-17 10:08:07.597 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:07.598 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.598 [http-nio-8080-exec-4] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@944896887 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:07.600 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.601 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c] from current transaction
+2026-02-17 10:08:07.604 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.604 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.604 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.604 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5353708c]
+2026-02-17 10:08:07.607 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:07.607 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d9e5ec8] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:07.607 [http-nio-8080-exec-4] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@798531661 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:07.609 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d9e5ec8]
+2026-02-17 10:08:07.609 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:07.610 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@639f1a74] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:07.610 [http-nio-8080-exec-4] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1548247249 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:07.612 [http-nio-8080-exec-4] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@639f1a74]
+2026-02-17 10:08:09.074 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/love-or-not
+2026-02-17 10:08:09.074 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:09.074 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/video/love-or-not
+2026-02-17 10:08:09.079 [http-nio-8080-exec-5] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:09.087 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:09.088 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62dbcc37] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:09.088 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@957136515 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:09.090 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62dbcc37]
+2026-02-17 10:08:09.091 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:09.091 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.091 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@336014475 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:09.092 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.092 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d] from current transaction
+2026-02-17 10:08:09.094 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.094 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.094 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.094 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@74a5bb7d]
+2026-02-17 10:08:09.096 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:09.097 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3a37e877] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:09.097 [http-nio-8080-exec-5] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1001522483 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:09.098 [http-nio-8080-exec-5] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3a37e877]
+2026-02-17 10:08:11.287 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/video/love-or-not
+2026-02-17 10:08:11.287 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:11.287 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/video/love-or-not
+2026-02-17 10:08:11.293 [http-nio-8080-exec-1] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:11.303 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:11.304 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7636880a] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:11.305 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@137923587 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:11.307 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7636880a]
+2026-02-17 10:08:11.308 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:11.308 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.308 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1654248638 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:11.310 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.310 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd] from current transaction
+2026-02-17 10:08:11.311 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.311 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.313 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.313 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6c39bebd]
+2026-02-17 10:08:11.318 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:11.319 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6e2b0d3a] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:11.319 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1518934759 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:11.321 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6e2b0d3a]
+2026-02-17 10:08:11.321 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:11.321 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@39b7d760] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:11.321 [http-nio-8080-exec-1] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@264458161 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:11.323 [http-nio-8080-exec-1] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@39b7d760]
+2026-02-17 10:08:25.486 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器检查路径: /api/comment/add
+2026-02-17 10:08:25.487 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - 是否跳过JWT验证: false
+2026-02-17 10:08:25.487 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT过滤器执行，请求路径: /api/comment/add
+2026-02-17 10:08:25.490 [http-nio-8080-exec-9] DEBUG c.t.c.JwtAuthenticationTokenFilter - JWT验证成功，用户ID: 14, 用户名: nini, 角色: 0
+2026-02-17 10:08:25.499 [http-nio-8080-exec-9] INFO  c.t.c.comment.CommentController - 收到评论请求 - uid: 14, vid: 13, root_id: 32, parent_id: 32, to_user_id: 14, content: nihao
+2026-02-17 10:08:25.501 [http-nio-8080-exec-9] INFO  c.t.service.impl.CommentServiceImpl - 开始发布评论 - uid: 14, vid: 13, parent_id: 32, root_id: 32
+2026-02-17 10:08:25.501 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:25.501 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.501 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@292761518 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will be managed by Spring
+2026-02-17 10:08:25.503 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.503 [http-nio-8080-exec-9] INFO  c.t.service.impl.CommentServiceImpl - 评论层级处理完成 - root_id: 32, parent_id: 32, to_user_id: 14
+2026-02-17 10:08:25.503 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405] from current transaction
+2026-02-17 10:08:25.507 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.507 [http-nio-8080-exec-9] INFO  c.t.service.impl.CommentServiceImpl - 评论插入数据库 - result: 1, comment_id: 34
+2026-02-17 10:08:25.508 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405] from current transaction
+2026-02-17 10:08:25.509 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.509 [http-nio-8080-exec-9] INFO  c.t.service.impl.CommentServiceImpl - 视频评论数已更新 - vid: 13
+2026-02-17 10:08:25.509 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.509 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.509 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@42823405]
+2026-02-17 10:08:25.510 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:25.510 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4c753d85] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:25.510 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@645864222 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:25.513 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4c753d85]
+2026-02-17 10:08:25.513 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Creating a new SqlSession
+2026-02-17 10:08:25.513 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7927642c] was not registered for synchronization because synchronization is not active
+2026-02-17 10:08:25.513 [http-nio-8080-exec-9] DEBUG o.m.s.t.SpringManagedTransaction - JDBC Connection [HikariProxyConnection@1745602164 wrapping com.mysql.cj.jdbc.ConnectionImpl@4dc48017] will not be managed by Spring
+2026-02-17 10:08:25.514 [http-nio-8080-exec-9] DEBUG org.mybatis.spring.SqlSessionUtils - Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7927642c]
+2026-02-17 10:08:26.939 [http-nio-8080-exec-10] INFO  c.t.handler.DanmuWebSocketHandler - 用户离开视频 13 的弹幕池
+2026-02-17 10:08:26.939 [http-nio-8080-exec-10] INFO  c.t.handler.DanmuWebSocketHandler - 视频 13 当前观看人数: 0
+2026-02-17 10:08:27.051 [http-nio-8080-exec-8] DEBUG c.t.handler.GlobalExceptionHandler - 客户端连接中断: /videos/9db7c553428703c33a53f9a0e1a118cd.mp4 (正常现象)
+2026-02-17 10:08:27.051 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.apache.catalina.connector.ClientAbortException: java.io.IOException: Connection reset by peer]
+2026-02-17 10:08:31.275 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-17 10:08:31.288 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

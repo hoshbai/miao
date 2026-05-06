@@ -46,9 +46,7 @@ http.interceptors.response.use(
       const userStore = useUserStore()
       
       switch (status) {
-        case 401:
-          // Unauthorized - token expired or invalid
-          // 只有在有 token 的情况下才清除登录状态（说明 token 真的过期了）
+        case 401: {
           const hasToken = localStorage.getItem('teri_token')
           if (hasToken && (headers.message === 'not login' || data?.message?.includes('登录') || data?.message?.includes('Token'))) {
             userStore.initData()
@@ -66,6 +64,7 @@ http.interceptors.response.use(
             ElMessage.error('认证失败，请重新登录')
           }
           break
+        }
         case 403:
           ElMessage.error('没有权限访问')
           break

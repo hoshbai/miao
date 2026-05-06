@@ -206,7 +206,7 @@ export const useVideoStore = defineStore('video', {
         )
 
         if (result.data.code === 200) {
-          return result.data.data
+          return true
         } else {
           ElMessage.error(result.data.message || '投币失败')
           throw new Error(result.data.message)

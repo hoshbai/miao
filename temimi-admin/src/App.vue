@@ -3,7 +3,9 @@
     <router-view></router-view>
     <div class="loading-mask" :class="isMaskShow ? 'show' : 'hide'" :style="`display: ${maskDisplay};`">
       <div class="loading-box">
-        <img :src="loadingImg" alt="">
+        <!-- 暂时注释掉loading.gif -->
+        <!-- <img :src="loadingImg" alt=""> -->
+        <div class="loading-text">加载中...</div>
       </div>
     </div>
   </div>
@@ -12,7 +14,8 @@
 <script>
 import { useUserStore } from '@/stores/user'
 import { useVideoStore } from '@/stores/video'
-import loadingImg from '@/assets/img/loading.gif'
+// 暂时注释掉loading.gif
+// import loadingImg from '@/assets/img/loading.gif'
 
 export default {
   name: "App",
@@ -24,7 +27,7 @@ export default {
       isMaskShow: false,
       userStore: null,
       videoStore: null,
-      loadingImg,
+      // loadingImg,
     }
   },
   methods: {
@@ -104,6 +107,12 @@ export default {
 .loading-box img {
   max-height: 33vh;
   max-width: 33vw;
+}
+
+.loading-text {
+  font-size: 18px;
+  color: #fff;
+  font-weight: 500;
 }
 
 .hide {

@@ -9,9 +9,7 @@
                 <div class="tab-item" :class="{ active: activeTab === 'live' }" @click="noPage">
                     <span>直播</span>
                 </div>
-                <div class="tab-item" :class="{ active: activeTab === 'article' }" @click="noPage">
-                    <span>专栏</span>
-                </div>
+
             </div>
             <div class="history-actions" v-if="historyList.length > 0">
                 <el-checkbox v-model="isManageMode" @change="handleManageMode">管理</el-checkbox>

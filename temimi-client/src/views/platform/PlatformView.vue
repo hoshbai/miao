@@ -4,7 +4,7 @@
         <div class="platform-header">
             <div class="header-content">
                 <div class="left-block">
-                    <div class="logo-container" @click="this.$router.push('/platform/home')">
+                    <div class="logo-container" @click="this.$router.push('/platform/upload-manager/manuscript')">
                         <img src="~assets/img/temimi-pink.png" alt="">
                         <span>创作中心</span>
                     </div>
@@ -95,10 +95,6 @@
                 投稿
             </div>
             <el-menu :default-active="active" class="nav-menu" :router="true">
-                <el-menu-item index="/platform/home">
-                    <i class="iconfont icon-shouye"></i>
-                    <span>首页</span>
-                </el-menu-item>
                 <el-sub-menu index="/platform/upload-manager">
                     <template #title>
                         <i class="iconfont icon-gaojian"></i>
@@ -107,10 +103,6 @@
                     <el-menu-item index="/platform/upload-manager/manuscript">稿件管理</el-menu-item>
                     <el-menu-item index="/platform/upload-manager/appeal">申诉管理</el-menu-item>
                 </el-sub-menu>
-                <el-menu-item index="/platform/data-up">
-                    <i class="iconfont icon-shuju"></i>
-                    <span>数据中心</span>
-                </el-menu-item>
                 <el-sub-menu index="/platform/interaction">
                     <template #title>
                         <i class="iconfont icon-hudong"></i>
@@ -155,7 +147,7 @@ export default {
     data() {
         return {
             active: "",
-            path: ["/platform/home", "/platform/upload-manager/manuscript", "/platform/upload-manager/appeal", "/platform/data-up", "/platform/comment", "/platform/danmu"],
+            path: ["/platform/upload-manager/manuscript", "/platform/upload-manager/appeal", "/platform/comment", "/platform/danmu"],
             isLoading: true,
         }
     },

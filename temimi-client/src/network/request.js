@@ -81,7 +81,7 @@ export function get(url, config) {
       } else {
         // Only show error for non-404 errors
         if (!err.response || err.response.status !== 404) {
-          ElMessage.error("特丽丽被玩坏了(¯﹃¯)");
+          ElMessage.error("被玩坏了(¯﹃¯)");
         }
         userStore.isLoading = false;
       }
@@ -191,7 +191,7 @@ export function post(url, data, headers) {
       } else {
         // Only show error for non-404 errors
         if (!err.response || err.response.status !== 404) {
-          ElMessage.error("特丽丽被玩坏了(¯﹃¯)");
+          ElMessage.error("被玩坏了(¯﹃¯)");
         }
         userStore.isLoading = false;
       }

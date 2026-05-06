@@ -1,0 +1,246 @@
+2026-02-17 10:07:49.218 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category ORDER BY mc_id ASC,sc_id ASC
+2026-02-17 10:07:49.253 - ==> Parameters: 
+2026-02-17 10:07:49.319 - <==      Total: 112
+2026-02-17 10:07:50.013 - ==>  Preparing: SELECT COUNT(*) AS total FROM video WHERE (status = ?)
+2026-02-17 10:07:50.014 - ==> Parameters: 1(Integer)
+2026-02-17 10:07:50.022 - <==      Total: 1
+2026-02-17 10:07:50.027 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE (status = ?) ORDER BY upload_date DESC LIMIT ?
+2026-02-17 10:07:50.029 - ==> Parameters: 1(Integer), 11(Long)
+2026-02-17 10:07:50.035 - <==      Total: 4
+2026-02-17 10:07:50.038 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:50.039 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:50.044 - <==      Total: 1
+2026-02-17 10:07:50.046 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:07:50.047 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:50.053 - <==      Total: 1
+2026-02-17 10:07:50.060 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category WHERE (sc_id = ?)
+2026-02-17 10:07:50.060 - ==> Parameters: montage(String)
+2026-02-17 10:07:50.063 - <==      Total: 1
+2026-02-17 10:07:50.066 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:50.067 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:50.071 - <==      Total: 1
+2026-02-17 10:07:50.073 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:07:50.074 - ==> Parameters: 13(Integer)
+2026-02-17 10:07:50.075 - <==      Total: 1
+2026-02-17 10:07:50.078 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category WHERE (sc_id = ?)
+2026-02-17 10:07:50.078 - ==> Parameters: funny(String)
+2026-02-17 10:07:50.080 - <==      Total: 1
+2026-02-17 10:07:50.081 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:50.081 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:50.083 - <==      Total: 1
+2026-02-17 10:07:50.085 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:07:50.085 - ==> Parameters: 12(Integer)
+2026-02-17 10:07:50.087 - <==      Total: 1
+2026-02-17 10:07:50.089 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category WHERE (sc_id = ?)
+2026-02-17 10:07:50.089 - ==> Parameters: online(String)
+2026-02-17 10:07:50.091 - <==      Total: 1
+2026-02-17 10:07:50.093 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:50.094 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:50.096 - <==      Total: 1
+2026-02-17 10:07:50.098 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:07:50.098 - ==> Parameters: 11(Integer)
+2026-02-17 10:07:50.099 - <==      Total: 1
+2026-02-17 10:07:50.101 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category WHERE (sc_id = ?)
+2026-02-17 10:07:50.103 - ==> Parameters: finish(String)
+2026-02-17 10:07:50.104 - <==      Total: 1
+2026-02-17 10:07:56.698 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category ORDER BY mc_id ASC,sc_id ASC
+2026-02-17 10:07:56.699 - ==> Parameters: 
+2026-02-17 10:07:56.709 - <==      Total: 112
+2026-02-17 10:07:57.556 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE vid=?
+2026-02-17 10:07:57.558 - ==> Parameters: 13(Integer)
+2026-02-17 10:07:57.559 - <==      Total: 1
+2026-02-17 10:07:57.561 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:57.561 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:57.562 - <==      Total: 1
+2026-02-17 10:07:57.563 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:07:57.563 - ==> Parameters: 13(Integer)
+2026-02-17 10:07:57.565 - <==      Total: 1
+2026-02-17 10:07:57.566 - ==>  Preparing: SELECT mc_id,sc_id,mc_name,sc_name,descr,rcm_tag FROM category WHERE (sc_id = ?)
+2026-02-17 10:07:57.567 - ==> Parameters: funny(String)
+2026-02-17 10:07:57.568 - <==      Total: 1
+2026-02-17 10:07:57.749 - ==>  Preparing: SELECT COUNT(*) AS total FROM comment WHERE (vid = ? AND root_id = ? AND is_deleted = ?)
+2026-02-17 10:07:57.749 - ==> Parameters: 13(Integer), 0(Integer), false(Boolean)
+2026-02-17 10:07:57.753 - <==      Total: 1
+2026-02-17 10:07:57.754 - ==>  Preparing: SELECT id,vid,uid,root_id,parent_id,to_user_id,content,love,bad,create_time,is_top,is_deleted FROM comment WHERE (vid = ? AND root_id = ? AND is_deleted = ?) ORDER BY love DESC LIMIT ?
+2026-02-17 10:07:57.754 - ==> Parameters: 13(Integer), 0(Integer), false(Boolean), 20(Long)
+2026-02-17 10:07:57.756 - <==      Total: 1
+2026-02-17 10:07:57.759 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:07:57.759 - ==> Parameters: 14(Integer)
+2026-02-17 10:07:57.763 - <==      Total: 1
+2026-02-17 10:07:57.766 - ==>  Preparing: SELECT COUNT( * ) AS total FROM comment WHERE (root_id = ? AND is_deleted = ?)
+2026-02-17 10:07:57.766 - ==> Parameters: 32(Integer), false(Boolean)
+2026-02-17 10:07:57.767 - <==      Total: 1
+2026-02-17 10:07:57.892 - ==>  Preparing: SELECT COUNT(*) AS total FROM video WHERE (status = ?)
+2026-02-17 10:07:57.892 - ==> Parameters: 1(Integer)
+2026-02-17 10:07:57.893 - <==      Total: 1
+2026-02-17 10:07:58.121 - ==>  Preparing: SELECT COUNT(*) AS total FROM video WHERE (status = ?)
+2026-02-17 10:07:58.121 - ==> Parameters: 1(Integer)
+2026-02-17 10:07:58.122 - <==      Total: 1
+2026-02-17 10:08:05.001 - ==>  Preparing: SELECT * FROM user WHERE username = ? AND state = 0
+2026-02-17 10:08:05.001 - ==> Parameters: nini(String)
+2026-02-17 10:08:05.002 - <==      Total: 1
+2026-02-17 10:08:05.103 - ==>  Preparing: SELECT id,uid,login_date,coin_rewarded,create_time FROM user_daily_login WHERE (uid = ? AND login_date = ?)
+2026-02-17 10:08:05.103 - ==> Parameters: 14(Integer), 2026-02-17(LocalDate)
+2026-02-17 10:08:05.110 - <==      Total: 0
+2026-02-17 10:08:05.115 - ==>  Preparing: INSERT INTO user_daily_login ( uid, login_date, coin_rewarded, create_time ) VALUES ( ?, ?, ?, ? )
+2026-02-17 10:08:05.115 - ==> Parameters: 14(Integer), 2026-02-17(LocalDate), 1(Integer), 2026-02-17T10:08:05.111830600(LocalDateTime)
+2026-02-17 10:08:05.118 - <==    Updates: 1
+2026-02-17 10:08:05.121 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.121 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.122 - <==      Total: 1
+2026-02-17 10:08:05.128 - ==>  Preparing: UPDATE user SET username=?, password=?, nickname=?, avatar=?, background=?, gender=?, description=?, exp=?, coin=?, vip=?, state=?, role=?, auth=?, create_date=? WHERE uid=?
+2026-02-17 10:08:05.129 - ==> Parameters: nini(String), $2a$10$a/sQoS.hCnkQX1hbZzS1Eeu4f0FreeNE2b6mwBdA/elRANXe8fH9C(String), shy(String), /avatars/avatar_14_1761195611161.jpg(String), /backgrounds/bg_14_1762146751390.jpg(String), 2(Integer), (String), 0(Integer), 7.9(Double), 0(Integer), 0(Integer), 0(Integer), 0(Integer), 2025-10-17T17:08:57(LocalDateTime), 14(Integer)
+2026-02-17 10:08:05.130 - <==    Updates: 1
+2026-02-17 10:08:05.131 - ==>  Preparing: INSERT INTO coin_transaction ( uid, amount, type, description, create_time ) VALUES ( ?, ?, ?, ?, ? )
+2026-02-17 10:08:05.133 - ==> Parameters: 14(Integer), 1.0(Double), 1(Integer), 每日登录奖励(String), 2026-02-17T10:08:05.131987100(LocalDateTime)
+2026-02-17 10:08:05.138 - <==    Updates: 1
+2026-02-17 10:08:05.142 - ==>  Preparing: INSERT INTO message ( from_uid, to_uid, type, content, target_type, target_content, is_read, create_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2026-02-17 10:08:05.143 - ==> Parameters: 0(Integer), 14(Integer), system(String), 恭喜您获得每日登录奖励 1 个硬币！每天登录都有奖励哦~(String), coin(String), 每日登录奖励(String), false(Boolean), 2026-02-17T10:08:05.140592300(LocalDateTime)
+2026-02-17 10:08:05.152 - <==    Updates: 1
+2026-02-17 10:08:05.163 - ==>  Preparing: SELECT COUNT( * ) AS total FROM user_daily_login WHERE (uid = ? AND login_date = ?)
+2026-02-17 10:08:05.163 - ==> Parameters: 14(Integer), 2026-02-17(LocalDate)
+2026-02-17 10:08:05.164 - <==      Total: 1
+2026-02-17 10:08:05.531 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.531 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.533 - <==      Total: 1
+2026-02-17 10:08:05.534 - ==>  Preparing: SELECT COUNT(*) FROM user_follow WHERE follower_id = ? AND status = 1
+2026-02-17 10:08:05.535 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.538 - <==      Total: 1
+2026-02-17 10:08:05.541 - ==>  Preparing: SELECT COUNT(*) FROM user_follow WHERE following_id = ? AND status = 1
+2026-02-17 10:08:05.541 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.542 - <==      Total: 1
+2026-02-17 10:08:05.875 - ==>  Preparing: SELECT id,uid,login_date,coin_rewarded,create_time FROM user_daily_login WHERE (uid = ? AND login_date = ?)
+2026-02-17 10:08:05.875 - ==> Parameters: 14(Integer), 2026-02-17(LocalDate)
+2026-02-17 10:08:05.876 - <==      Total: 1
+2026-02-17 10:08:05.878 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND play > ? AND play_time IS NOT NULL) ORDER BY play_time DESC LIMIT 0, 20
+2026-02-17 10:08:05.879 - ==> Parameters: 14(Integer), 0(Integer)
+2026-02-17 10:08:05.879 - ==>  Preparing: SELECT fid,uid,type,visible,cover,title,description,count,is_delete FROM favorite WHERE (uid = ? AND is_delete = ?) ORDER BY fid DESC
+2026-02-17 10:08:05.880 - ==> Parameters: 14(Integer), 0(Integer)
+2026-02-17 10:08:05.885 - <==      Total: 1
+2026-02-17 10:08:05.885 - <==      Total: 4
+2026-02-17 10:08:05.887 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE vid=?
+2026-02-17 10:08:05.887 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.888 - <==      Total: 1
+2026-02-17 10:08:05.891 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.891 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.894 - <==      Total: 1
+2026-02-17 10:08:05.896 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:08:05.897 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.897 - <==      Total: 1
+2026-02-17 10:08:05.904 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE vid=?
+2026-02-17 10:08:05.904 - ==> Parameters: 11(Integer)
+2026-02-17 10:08:05.906 - <==      Total: 1
+2026-02-17 10:08:05.907 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.907 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.908 - <==      Total: 1
+2026-02-17 10:08:05.910 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:08:05.910 - ==> Parameters: 11(Integer)
+2026-02-17 10:08:05.911 - <==      Total: 1
+2026-02-17 10:08:05.912 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE vid=?
+2026-02-17 10:08:05.912 - ==> Parameters: 12(Integer)
+2026-02-17 10:08:05.913 - <==      Total: 1
+2026-02-17 10:08:05.914 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:05.914 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.914 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:05.914 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.915 - <==      Total: 1
+2026-02-17 10:08:05.915 - <==      Total: 1
+2026-02-17 10:08:05.915 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:08:05.916 - ==> Parameters: 12(Integer)
+2026-02-17 10:08:05.916 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:08:05.916 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:05.916 - <==      Total: 1
+2026-02-17 10:08:05.917 - <==      Total: 1
+2026-02-17 10:08:05.918 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE vid=?
+2026-02-17 10:08:05.918 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:05.920 - <==      Total: 1
+2026-02-17 10:08:05.920 - ==>  Preparing: UPDATE video_stats SET play=?, danmu=?, good=?, bad=?, coin=?, collect=?, share=?, comment=? WHERE vid=?
+2026-02-17 10:08:05.920 - ==> Parameters: 3(Integer), 0(Integer), 1(Integer), 0(Integer), 2(Integer), 0(Integer), 0(Integer), 1(Integer), 13(Integer)
+2026-02-17 10:08:05.920 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:05.921 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:05.921 - <==      Total: 1
+2026-02-17 10:08:05.922 - <==    Updates: 1
+2026-02-17 10:08:05.922 - ==>  Preparing: SELECT vid,play,danmu,good,bad,coin,collect,share,comment FROM video_stats WHERE vid=?
+2026-02-17 10:08:05.922 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:05.923 - <==      Total: 1
+2026-02-17 10:08:05.924 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:05.924 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:05.925 - <==      Total: 1
+2026-02-17 10:08:05.933 - ==>  Preparing: UPDATE user_video SET uid=?, vid=?, play=?, love=?, unlove=?, coin=?, collect=?, play_time=?, love_time=?, coin_time=? WHERE id=?
+2026-02-17 10:08:05.933 - ==> Parameters: 14(Integer), 13(Integer), 3(Integer), 1(Integer), 0(Integer), 2(Integer), 0(Integer), 2026-02-17T10:08:05.926828200(LocalDateTime), 2026-02-02T13:16:14(LocalDateTime), 2026-02-02T13:16:35(LocalDateTime), 55(Integer)
+2026-02-17 10:08:05.934 - <==    Updates: 1
+2026-02-17 10:08:06.206 - ==>  Preparing: SELECT fid,uid,type,visible,cover,title,description,count,is_delete FROM favorite WHERE fid=?
+2026-02-17 10:08:06.206 - ==> Parameters: 16(Integer)
+2026-02-17 10:08:06.207 - <==      Total: 1
+2026-02-17 10:08:06.209 - ==>  Preparing: SELECT id,vid,fid,time,is_remove FROM favorite_video WHERE (fid = ? AND is_remove IS NULL) ORDER BY time DESC
+2026-02-17 10:08:06.209 - ==> Parameters: 16(Integer)
+2026-02-17 10:08:06.213 - <==      Total: 2
+2026-02-17 10:08:06.224 - ==>  Preparing: SELECT COUNT(*) AS total FROM video WHERE (vid IN (?, ?) AND status = ?)
+2026-02-17 10:08:06.224 - ==> Parameters: 14(Integer), 11(Integer), 1(Integer)
+2026-02-17 10:08:06.225 - <==      Total: 1
+2026-02-17 10:08:06.225 - ==>  Preparing: SELECT vid,uid,title,type,auth,duration,mc_id,sc_id,tags,descr,cover_url,video_url,status,upload_date,delete_date FROM video WHERE (vid IN (?,?) AND status = ?) ORDER BY upload_date DESC LIMIT ?
+2026-02-17 10:08:06.226 - ==> Parameters: 14(Integer), 11(Integer), 1(Integer), 10(Long)
+2026-02-17 10:08:06.226 - <==      Total: 2
+2026-02-17 10:08:06.228 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:06.228 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:06.229 - <==      Total: 1
+2026-02-17 10:08:06.230 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:06.230 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:06.231 - <==      Total: 1
+2026-02-17 10:08:07.595 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:07.595 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:07.596 - <==      Total: 1
+2026-02-17 10:08:07.598 - ==>  Preparing: INSERT INTO user_video (uid, vid, love, love_time, play_time, play, coin, collect) VALUES (?, ?, 1, NOW(), NOW(), 0, 0, 0) ON DUPLICATE KEY UPDATE love = 1, love_time = NOW()
+2026-02-17 10:08:07.598 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:07.600 - <==    Updates: 2
+2026-02-17 10:08:07.602 - ==>  Preparing: UPDATE video_stats SET good = good + 1 WHERE (vid = ?)
+2026-02-17 10:08:07.603 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:07.604 - <==    Updates: 1
+2026-02-17 10:08:07.608 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:07.608 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:07.609 - <==      Total: 1
+2026-02-17 10:08:07.610 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:07.611 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:07.612 - <==      Total: 1
+2026-02-17 10:08:09.089 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:09.089 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:09.090 - <==      Total: 1
+2026-02-17 10:08:09.091 - ==>  Preparing: UPDATE user_video SET love = 0 WHERE uid = ? AND vid = ?
+2026-02-17 10:08:09.091 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:09.092 - <==    Updates: 1
+2026-02-17 10:08:09.093 - ==>  Preparing: UPDATE video_stats SET good = GREATEST(good - 1, 0) WHERE (vid = ?)
+2026-02-17 10:08:09.093 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:09.094 - <==    Updates: 1
+2026-02-17 10:08:09.097 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:09.097 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:09.098 - <==      Total: 1
+2026-02-17 10:08:11.306 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:11.306 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:11.307 - <==      Total: 1
+2026-02-17 10:08:11.308 - ==>  Preparing: INSERT INTO user_video (uid, vid, love, love_time, play_time, play, coin, collect) VALUES (?, ?, 1, NOW(), NOW(), 0, 0, 0) ON DUPLICATE KEY UPDATE love = 1, love_time = NOW()
+2026-02-17 10:08:11.309 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:11.310 - <==    Updates: 2
+2026-02-17 10:08:11.310 - ==>  Preparing: UPDATE video_stats SET good = good + 1 WHERE (vid = ?)
+2026-02-17 10:08:11.311 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:11.311 - <==    Updates: 1
+2026-02-17 10:08:11.319 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:11.320 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:11.320 - <==      Total: 1
+2026-02-17 10:08:11.322 - ==>  Preparing: SELECT id,uid,vid,play,love,unlove,coin,collect,play_time,love_time,coin_time FROM user_video WHERE (uid = ? AND vid = ?)
+2026-02-17 10:08:11.322 - ==> Parameters: 14(Integer), 13(Integer)
+2026-02-17 10:08:11.323 - <==      Total: 1
+2026-02-17 10:08:25.501 - ==>  Preparing: SELECT id,vid,uid,root_id,parent_id,to_user_id,content,love,bad,create_time,is_top,is_deleted FROM comment WHERE id=?
+2026-02-17 10:08:25.502 - ==> Parameters: 32(Integer)
+2026-02-17 10:08:25.502 - <==      Total: 1
+2026-02-17 10:08:25.505 - ==>  Preparing: INSERT INTO comment ( vid, uid, root_id, parent_id, to_user_id, content, love, bad, create_time, is_top, is_deleted ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )
+2026-02-17 10:08:25.505 - ==> Parameters: 13(Integer), 14(Integer), 32(Integer), 32(Integer), 14(Integer), nihao(String), 0(Integer), 0(Integer), 2026-02-17T10:08:25.501674300(LocalDateTime), false(Boolean), false(Boolean)
+2026-02-17 10:08:25.507 - <==    Updates: 1
+2026-02-17 10:08:25.508 - ==>  Preparing: UPDATE video_stats SET comment = comment + 1 WHERE (vid = ?)
+2026-02-17 10:08:25.508 - ==> Parameters: 13(Integer)
+2026-02-17 10:08:25.509 - <==    Updates: 1
+2026-02-17 10:08:25.510 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:25.512 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:25.513 - <==      Total: 1
+2026-02-17 10:08:25.513 - ==>  Preparing: SELECT uid,username,password,nickname,avatar,background,gender,description,exp,coin,vip,state,role,auth,auth_msg,create_date,delete_date FROM user WHERE uid=?
+2026-02-17 10:08:25.514 - ==> Parameters: 14(Integer)
+2026-02-17 10:08:25.514 - <==      Total: 1

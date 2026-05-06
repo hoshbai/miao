@@ -174,7 +174,7 @@ export default {
                 })
             })
             .catch(() => {
-                ElMessage.error('特丽丽被玩坏了(¯﹃¯)');
+                ElMessage.error('被玩坏了(¯﹃¯)');
             })
             .finally(() => {
                 this.loading = false;

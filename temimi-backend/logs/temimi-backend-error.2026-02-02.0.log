@@ -1,0 +1,18 @@
+2026-02-02 09:41:42.867 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field danmuWebSocketHandler in com.temimi.config.WebSocketConfig required a bean of type 'com.temimi.handler.DanmuWebSocketHandler' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.temimi.handler.DanmuWebSocketHandler' in your configuration.
+

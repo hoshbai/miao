@@ -12,7 +12,7 @@ export const commentApi = {
    * @param {Object} params - Query params { page, pageSize, sort }
    * @returns {Promise} Response with comment list
    */
-  async getList(videoId, params = {}) {
+  async getList(videoId) {
     const response = await http.get('/api/comment/get', {
       params: { vid: videoId, offset: 0, type: 1 }
     })

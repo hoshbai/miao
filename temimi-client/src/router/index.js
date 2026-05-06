@@ -2,42 +2,38 @@ import { createRouter, createWebHistory } from 'vue-router'
 const Index = () => import('views/IndexVue.vue')
 const NotFound = () => import('@/views/NotFound.vue')
 const Platform = () => import('@/views/platform/PlatformView.vue')
-const PlatformHome = () => import('@/views/platform/children/PlatformHome.vue')
-const PlatformUpload = () => import('@/views/platform/children/PlatformUpload.vue')
-const PlatformManuscript = () => import('@/views/platform/children/PlatformManuscript.vue')
-const PlatformAppeal = () => import('@/views/platform/children/PlatformAppeal.vue')
-const PlatformData = () => import('@/views/platform/children/PlatformData.vue')
-const PlatformComment = () => import('@/views/platform/children/PlatformComment.vue')
-const PlatformDanmu = () => import('@/views/platform/children/PlatformDanmu.vue')
-const VideoUpload = () => import('@/views/platform/children/uploadChildren/VideoUpload.vue')
-const TextUpload = () => import('@/views/platform/children/uploadChildren/TextUpload.vue')
+const PlatformUpload = () => import('@/views/platform/pages/PlatformUpload.vue')
+const PlatformManuscript = () => import('@/views/platform/pages/PlatformManuscript.vue')
+const PlatformAppeal = () => import('@/views/platform/pages/PlatformAppeal.vue')
+const PlatformComment = () => import('@/views/platform/pages/PlatformComment.vue')
+const PlatformDanmu = () => import('@/views/platform/pages/PlatformDanmu.vue')
+const VideoUpload = () => import('@/views/platform/pages/upload/VideoUpload.vue')
 const VideoDetail = () => import('@/views/detail/VideoDetail.vue')
 const Message = () => import('@/views/message/MessageView.vue')
-const MessageReply = () => import('@/views/message/children/MessageReply.vue')
-const MessageAt = () => import('@/views/message/children/MessageAt.vue')
-const MessageLove = () => import('@/views/message/children/MessageLove.vue')
-const MessageSystem = () => import('@/views/message/children/MessageSystem.vue')
-const MessageWhisper = () => import('@/views/message/children/MessageWhisper.vue')
-const MessageConfig = () => import('@/views/message/children/MessageConfig.vue')
-const WhisperDialog = () => import('@/views/message/children/children/WhisperDialog.vue')
+const MessageReply = () => import('@/views/message/pages/MessageReply.vue')
+const MessageAt = () => import('@/views/message/pages/MessageAt.vue')
+const MessageLove = () => import('@/views/message/pages/MessageLove.vue')
+const MessageSystem = () => import('@/views/message/pages/MessageSystem.vue')
+const MessageWhisper = () => import('@/views/message/pages/MessageWhisper.vue')
+const MessageConfig = () => import('@/views/message/pages/MessageConfig.vue')
+const WhisperDialog = () => import('@/views/message/pages/WhisperDialog.vue')
 const Search = () => import('@/views/search/SearchView.vue')
-const SearchVideo = () => import('@/views/search/children/SearchVideo.vue')
-const SearchUser = () => import('@/views/search/children/SearchUser.vue')
+const SearchVideo = () => import('@/views/search/pages/SearchVideo.vue')
+const SearchUser = () => import('@/views/search/pages/SearchUser.vue')
 const Space = () => import('@/views/space/SpaceView.vue')
-const SpaceHome = () => import('@/views/space/children/SpaceHome.vue')
-const SpaceVideo = () => import('@/views/space/children/SpaceVideo.vue')
-const SpaceArticle = () => import('@/views/space/children/SpaceArticle.vue')
-const SpaceDynamic = () => import('@/views/space/children/SpaceDynamic.vue')
-const SpaceFavlist = () => import('@/views/space/children/SpaceFavlist.vue')
-const SpaceSetting = () => import('@/views/space/children/SpaceSetting.vue')
-const SpaceFollow = () => import('@/views/space/children/SpaceFollow.vue')
-const SpaceFans = () => import('@/views/space/children/SpaceFans.vue')
-const SpaceHistory = () => import('@/views/space/children/SpaceHistory.vue')
+const SpaceHome = () => import('@/views/space/pages/SpaceHome.vue')
+const SpaceVideo = () => import('@/views/space/pages/SpaceVideo.vue')
+const SpaceDynamic = () => import('@/views/space/pages/SpaceDynamic.vue')
+const SpaceFavlist = () => import('@/views/space/pages/SpaceFavlist.vue')
+const SpaceSetting = () => import('@/views/space/pages/SpaceSetting.vue')
+const SpaceFollow = () => import('@/views/space/pages/SpaceFollow.vue')
+const SpaceFans = () => import('@/views/space/pages/SpaceFans.vue')
+const SpaceHistory = () => import('@/views/space/pages/SpaceHistory.vue')
 const Account = () => import('@/views/account/AccountView.vue')
-const AccountHome = () => import('@/views/account/children/AccountHome.vue')
-const AccountInfo = () => import('@/views/account/children/AccountInfo.vue')
-const AccountAvatar = () => import('@/views/account/children/AccountAvatar.vue')
-const AccountSecurity = () => import('@/views/account/children/AccountSecurity.vue')
+const AccountHome = () => import('@/views/account/pages/AccountHome.vue')
+const AccountInfo = () => import('@/views/account/pages/AccountInfo.vue')
+const AccountAvatar = () => import('@/views/account/pages/AccountAvatar.vue')
+const AccountSecurity = () => import('@/views/account/pages/AccountSecurity.vue')
 
 
 const routes = [
@@ -59,22 +55,13 @@ const routes = [
     // Platform (Creator Center)
     {
         path: '/platform',
-        redirect: '/platform/home',
+        redirect: '/platform/upload-manager/manuscript',
         component: Platform,
         meta: { 
             requiresAuth: true,
             feature: 'platform'
         },
         children: [
-            { 
-                path: '/platform/home', 
-                name: 'platform-home',
-                component: PlatformHome, 
-                meta: { 
-                    requiresAuth: true,
-                    title: 'Creator Center - Home'
-                } 
-            },
             {
                 path: '/platform/upload',
                 component: PlatformUpload,
@@ -91,15 +78,6 @@ const routes = [
                         meta: { 
                             requiresAuth: true,
                             title: 'Upload Video'
-                        } 
-                    },
-                    { 
-                        path: '/platform/upload/text', 
-                        name: 'upload-text',
-                        component: TextUpload, 
-                        meta: { 
-                            requiresAuth: true,
-                            title: 'Upload Article'
                         } 
                     },
                 ]
@@ -124,15 +102,6 @@ const routes = [
                 meta: { 
                     requiresAuth: true,
                     title: 'Appeal Manager'
-                } 
-            },
-            { 
-                path: '/platform/data-up', 
-                name: 'data-center',
-                component: PlatformData, 
-                meta: { 
-                    requiresAuth: true,
-                    title: 'Data Center'
                 } 
             },
             { 
@@ -303,15 +272,6 @@ const routes = [
                 meta: { 
                     requiresAuth: false,
                     title: 'Videos'
-                } 
-            },
-            { 
-                path: '/space/:uid/article', 
-                name: 'space-article',
-                component: SpaceArticle, 
-                meta: { 
-                    requiresAuth: false,
-                    title: 'Articles'
                 } 
             },
             { 

@@ -8,7 +8,7 @@
                     <h1 :title="video.title" class="video-title">{{ video.title }}</h1>
                     <div class="video-info-detail">
                         <div class="video-info-detail-list">
-                            <!-- 排名暂时没做，到时可能还得在数据库加一个属性 -->
+                            <!-- 排名没做 -->
                             <a href="/popular/rank/all" target="_blank" class="honor item honor-rank" v-if="video.top">
                                 <i class="iconfont icon-paihang"></i>
                                 <span class="honor-text">全站排行榜最高第1名</span>
@@ -36,7 +36,7 @@
                 <PlayerWrap :videoUrl="video.videoUrl" :title="video.title" :duration="video.duration" :user="user"
                     :population="population" v-model:jumpTimePoint="jumpTimePoint" v-model:autonext="autonext"
                     @resize="updatePlayerSize" @sendDm="sendDanmu" @next="next"></PlayerWrap>
-                <!-- 三连转发 -->
+                <!-- 三连 -->
                 <div class="video-toolbar-container">
                     <div class="video-toolbar-left">
                         <div class="toolbar-left-item-wrap">
@@ -45,9 +45,7 @@
                                 @click="loveOrNot(true, !videoStore.attitudeToVideo.love)">
                                 <i class="iconfont icon-dianzan"></i>
                                 <span class="video-toolbar-item-text">{{ handleNum(good) }}</span>
-                                <div class="dianzan-gif" :class="isGifShow ? 'gif-show' : 'gif-hide'">
-                                    <img src="~assets/img/dianzan.gif" alt="" v-if="gifDisplay">
-                                </div>
+                            
                             </div>
                         </div>
                         <div class="toolbar-left-item-wrap">
@@ -158,52 +156,6 @@
                                     </div>
                                     <div class="up-description" :title="user.description">{{ user.description }}</div>
                                 </div>
-                                <div class="up-info__btn-panel">
-                                    <div class="default-btn follow-btn not-follow" v-if="true" @click="noPage">
-                                        <i class="iconfont icon-jia"></i>
-                                        关注 {{ handleNum(user.fansCount) }}
-                                    </div>
-                                    <VPopover popStyle="padding-top: 10px;">
-
-                                        <template #reference>
-                                            <div class="default-btn follow-btn following" v-if="false">
-                                                <i class="iconfont icon-caidan"></i>
-                                                已关注 {{ handleNum(user.fansCount) }}
-                                            </div>
-                                        </template>
-
-                                        <template #content>
-                                            <div class="following-dropdown">
-                                                <div class="dropdown-item">
-                                                    <span>设置分组</span>
-                                                </div>
-                                                <div class="dropdown-item">
-                                                    <span>取消关注</span>
-                                                </div>
-                                            </div>
-                                        </template>
-                                    </VPopover>
-                                    <VPopover popStyle="padding-top: 10px;">
-
-                                        <template #reference>
-                                            <div class="default-btn follow-btn following" v-if="false">
-                                                <i class="iconfont icon-caidan"></i>
-                                                已互粉 {{ handleNum(user.fansCount) }}
-                                            </div>
-                                        </template>
-
-                                        <template #content>
-                                            <div class="following-dropdown">
-                                                <div class="dropdown-item">
-                                                    <span>设置分组</span>
-                                                </div>
-                                                <div class="dropdown-item">
-                                                    <span>取消关注</span>
-                                                </div>
-                                            </div>
-                                        </template>
-                                    </VPopover>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -211,128 +163,7 @@
                     <DanmuBox :boxHeight="playerSize.height" :authorId="user.uid"
                         @jump="(time) => jumpTimePoint = time">
                     </DanmuBox>
-                    <!-- 相关视频列表 -->
-                    <div class="recommend-list">
-                        <div class="next-play">
-                            <p class="rec-title">
-                                接下来播放
-                                <span class="next-button" @click="autonext = !autonext">
-                                    <span class="txt">自动连播</span>
-                                    <span class="switch-button" :class="{ 'on': autonext }"></span>
-                                </span>
-                            </p>
-                            <!-- 视频卡片 -->
-                            <div class="video-page-card-small" v-if="recommendVideos.length > 0">
-                                <div class="card-box">
-                                    <div class="pic-box">
-                                        <div class="pic" @click="changeVideo(recommendVideos[0].video.vid)">
-                                            <img :src="recommendVideos[0].video.coverUrl" alt="">
-                                            <span class="duration">
-                                                {{ handleDuration(recommendVideos[0].video.duration) }}
-                                            </span>
-                                        </div>
-                                    </div>
-                                    <div class="info">
-                                        <p class="title" @click="changeVideo(recommendVideos[0].video.vid)">
-                                            {{ recommendVideos[0].video.title }}
-                                        </p>
-                                        <a :href="`/space/${recommendVideos[0].user.uid}`" target="_blank"
-                                            class="upname">
-                                            <svg t="1703614018039" class="icon" viewBox="0 0 1024 1024" version="1.1"
-                                                xmlns="http://www.w3.org/2000/svg" p-id="4221" width="18" height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="4222"></path>
-                                                <path
-                                                    d="M419.2 544c0 51.2-3.2 108.8-83.2 108.8S252.8 595.2 252.8 544v-217.6H192v243.2c0 96 51.2 140.8 140.8 140.8 89.6 0 147.2-48 147.2-144v-240h-60.8V544zM710.4 326.4h-156.8V704h60.8v-147.2h96c102.4 0 121.6-67.2 121.6-115.2 0-44.8-19.2-115.2-121.6-115.2z m-3.2 179.2h-92.8V384h92.8c32 0 60.8 12.8 60.8 60.8 0 44.8-32 60.8-60.8 60.8z"
-                                                    p-id="4223"></path>
-                                            </svg>
-                                            <span class="name">{{ recommendVideos[0].user.nickname }}</span>
-                                        </a>
-                                        <div class="playinfo">
-                                            <svg t="1703614610134" class="playinfo-play" viewBox="0 0 1024 1024"
-                                                version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="4864" width="18"
-                                                height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="4865" fill="#aaaaaa"></path>
-                                                <path
-                                                    d="M684.8 483.2l-256-112c-22.4-9.6-44.8 6.4-44.8 28.8v224c0 22.4 22.4 38.4 44.8 28.8l256-112c25.6-9.6 25.6-48 0-57.6z"
-                                                    p-id="4866"></path>
-                                            </svg>
-                                            {{ handleNum(recommendVideos[0].stats.play) }}
-                                            <svg t="1703614725224" class="playinfo-dm" viewBox="0 0 1024 1024"
-                                                version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5601"
-                                                id="mx_n_1703614725225" width="18" height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="5602"></path>
-                                                <path
-                                                    d="M240 384h64v64h-64zM368 384h384v64h-384zM432 576h352v64h-352zM304 576h64v64h-64z"
-                                                    p-id="5603"></path>
-                                            </svg>
-                                            {{ handleNum(recommendVideos[0].stats.danmu) }}
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- 分隔线 -->
-                            <div class="split-line"></div>
-                        </div>
-                        <div class="rec-list" v-if="recommendVideos.length > 1">
-                            <!-- 视频卡片 -->
-                            <div class="video-page-card-small" v-for="(item, index) in recommendVideos.slice(1,)"
-                                :key="index">
-                                <div class="card-box">
-                                    <div class="pic-box">
-                                        <div class="pic" @click="changeVideo(item.video.vid)">
-                                            <img :src="item.video.coverUrl" alt="">
-                                            <span class="duration">{{ handleDuration(item.video.duration) }}</span>
-                                        </div>
-                                    </div>
-                                    <div class="info">
-                                        <p class="title" @click="changeVideo(item.video.vid)">{{ item.video.title }}</p>
-                                        <a :href="`/space/${item.user.uid}`" target="_blank" class="upname">
-                                            <svg t="1703614018039" class="icon" viewBox="0 0 1024 1024" version="1.1"
-                                                xmlns="http://www.w3.org/2000/svg" p-id="4221" width="18" height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="4222"></path>
-                                                <path
-                                                    d="M419.2 544c0 51.2-3.2 108.8-83.2 108.8S252.8 595.2 252.8 544v-217.6H192v243.2c0 96 51.2 140.8 140.8 140.8 89.6 0 147.2-48 147.2-144v-240h-60.8V544zM710.4 326.4h-156.8V704h60.8v-147.2h96c102.4 0 121.6-67.2 121.6-115.2 0-44.8-19.2-115.2-121.6-115.2z m-3.2 179.2h-92.8V384h92.8c32 0 60.8 12.8 60.8 60.8 0 44.8-32 60.8-60.8 60.8z"
-                                                    p-id="4223"></path>
-                                            </svg>
-                                            <span class="name">{{ item.user.nickname }}</span>
-                                        </a>
-                                        <div class="playinfo">
-                                            <svg t="1703614610134" class="playinfo-play" viewBox="0 0 1024 1024"
-                                                version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="4864" width="18"
-                                                height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="4865" fill="#aaaaaa"></path>
-                                                <path
-                                                    d="M684.8 483.2l-256-112c-22.4-9.6-44.8 6.4-44.8 28.8v224c0 22.4 22.4 38.4 44.8 28.8l256-112c25.6-9.6 25.6-48 0-57.6z"
-                                                    p-id="4866"></path>
-                                            </svg>
-                                            {{ handleNum(item.stats.play) }}
-                                            <svg t="1703614725224" class="playinfo-dm" viewBox="0 0 1024 1024"
-                                                version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5601"
-                                                id="mx_n_1703614725225" width="18" height="18">
-                                                <path
-                                                    d="M800 128H224C134.4 128 64 198.4 64 288v448c0 89.6 70.4 160 160 160h576c89.6 0 160-70.4 160-160V288c0-89.6-70.4-160-160-160z m96 608c0 54.4-41.6 96-96 96H224c-54.4 0-96-41.6-96-96V288c0-54.4 41.6-96 96-96h576c54.4 0 96 41.6 96 96v448z"
-                                                    p-id="5602"></path>
-                                                <path
-                                                    d="M240 384h64v64h-64zM368 384h384v64h-384zM432 576h352v64h-352zM304 576h64v64h-64z"
-                                                    p-id="5603"></path>
-                                            </svg>
-                                            {{ handleNum(item.stats.danmu) }}
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    
                 </div>
             </div>
         </div>
@@ -518,11 +349,9 @@ export default {
             }
         },
 
-        // 获取弹幕列表
         async getDanmuList() {
             try {
-                const data = await this.danmuStore.fetchDanmuList(this.$route.params.vid);
-                // Danmu store already updates its state
+                await this.danmuStore.fetchDanmuList(this.$route.params.vid);
             } catch (error) {
                 console.error('Failed to fetch danmu list:', error);
             }
@@ -1409,45 +1238,6 @@ export default {
     transition: 0.3s all;
 }
 
-.follow-btn {
-    width: 200px;
-}
-
-.follow-btn.following {
-    color: var(--text3);
-    background-color: var(--graph_bg_thick);
-}
-
-.follow-btn.following:hover {
-    background-color: var(--graph_bg_regular);
-}
-
-.follow-btn.not-follow {
-    background: var(--brand_pink);
-    color: var(--text_white);
-}
-
-.follow-btn.not-follow:hover {
-    background: var(--Pi4);
-}
-
-.follow-btn .iconfont {
-    font-size: 14px;
-    margin-right: 2px;
-}
-
-.following-dropdown {
-    padding: 8px 0px;
-}
-
-.following-dropdown .dropdown-item:hover {
-    color: var(--brand_pink);
-}
-
-.recommend-list {
-    margin-top: 18px;
-}
-
 .rec-title {
     font-size: 15px;
     -webkit-font-smoothing: antialiased;
@@ -1686,10 +1476,6 @@ export default {
 
     .up-description {
         font-size: 14px;
-    }
-
-    .follow-btn {
-        width: 230px;
     }
 }
 </style>

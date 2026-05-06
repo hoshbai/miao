@@ -37,6 +37,15 @@ public class ApiResult<T> {
         return result;
     }
 
+    // 成功响应 (带提示信息和数据)
+    public static <T> ApiResult<T> success(String message, T data) {
+        ApiResult<T> result = new ApiResult<>();
+        result.setCode(200);
+        result.setMessage(message);
+        result.setData(data);
+        return result;
+    }
+
     // 失败响应 (自定义消息)
     public static <T> ApiResult<T> error(String message) {
         ApiResult<T> result = new ApiResult<>();

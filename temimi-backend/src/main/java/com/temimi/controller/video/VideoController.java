@@ -211,7 +211,7 @@ public class VideoController {
             boolean success = videoBusinessService.coinVideo(uid, vid, count);
             
             if (success) {
-                return ApiResult.success("投币成功");
+                return ApiResult.success("投币成功", "投币成功");
             } else {
                 return ApiResult.error("投币失败");
             }

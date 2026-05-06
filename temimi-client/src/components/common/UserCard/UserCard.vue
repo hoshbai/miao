@@ -12,7 +12,6 @@
                     >{{ user.nickname }}</a>
                     <div class="gender female" v-if="user.gender === 0"><el-icon size="12"><Female /></el-icon></div>
                     <div class="gender male" v-if="user.gender === 1"><el-icon size="12"><Male /></el-icon></div>
-                    <VLevel :level="handleLevel(user.exp)" :size="12"></VLevel>
                     <span class="vip" v-if="user.vip !== 0">
                         {{ user.vip === 1 ? '月度' : user.vip === 2 ? '季度' : '年度' }}大会员
                     </span>
@@ -51,15 +50,14 @@
 
 <script>
 import VAvatar from '@/components/common/VAvatar.vue';
-import { handleNum, handleLevel } from '@/utils/utils.js';
-import VLevel from '@/components/common/UserCard/VLevel.vue';
+import { handleNum } from '@/utils/utils.js';
 import { useUserStore } from '@/stores/user';
+import { ElMessage } from 'element-plus';
 
 export default {
     name: "UserCard",
     components: {
         VAvatar,
-        VLevel,
     },
     setup() {
         const userStore = useUserStore();
@@ -83,11 +81,6 @@ export default {
         // 处理大于一万的数字
         handleNum(number) {
             return handleNum(number);
-        },
-
-        // 计算用户等级
-        handleLevel(exp) {
-            return handleLevel(exp);
         },
 
         // 创建聊天

@@ -38,7 +38,7 @@
                 <span class="i-list i-1">
                     <span class="title">视频格式</span>
                     <span class="title-block">
-                        <span>网页端、桌面客户端推荐上传的格式为：mp4</span><br>
+                        <span>推荐上传的格式为：mp4</span><br>
                         <span>暂不允许上传其他格式</span><br>
                     </span>
                 </span>
@@ -364,7 +364,7 @@ export default {
                 title: "",  // 投稿标题
                 type: 1,    // 投稿类型 1自制 2转载
                 auth: 0,    // 0不设置权限 1未经作者授权禁止转载
-                category: [{id: "anime", name: "番剧"}, {id: "finish", name: "完结动画"}],  // 投稿分区
+                category: [{id: "life", name: "生活"}, {id: "funny", name: "搞笑"}],  // 投稿分区
                 tags: [],   // 投稿标签
                 descr: "",  // 投稿简介
             },
@@ -413,7 +413,7 @@ export default {
                 title: "",
                 type: 1,
                 auth: 0,
-                category: [{id: "anime", name: "番剧"}, {id: "finish", name: "完结动画"}],
+                category: [{id: "life", name: "生活"}, {id: "funny", name: "搞笑"}],
                 tags: [],
                 descr: "",
             }
@@ -469,7 +469,7 @@ export default {
                 this.upload();  //开始上传
             } else {
                 // 文件大小超出限制
-                ElMessage.error("视频太大了，特丽丽装不下呜~")
+                ElMessage.error("视频太大了，装不下呜~")
             }
         },
 
@@ -529,7 +529,7 @@ export default {
                 this.upload();  //开始上传
             } else {
                 // 文件大小超出限制
-                ElMessage.error("视频太大了，特丽丽装不下呜~");
+                ElMessage.error("视频太大了，装不下呜~");
             }
         },
 
@@ -862,7 +862,7 @@ export default {
 
         // 存草稿
         draft() {
-            ElMessage.warning("该功能暂未开放呜~");
+            ElMessage.warning("该功能暂未开放~");
         },
 
         async submit() {
@@ -921,7 +921,7 @@ export default {
                 })
             })
             .catch(() => {
-                ElMessage.error('特丽丽被玩坏了(¯﹃¯)');
+                ElMessage.error('被玩坏了，投稿失败，请稍后再试');
                 this.userStore.isLoading = false;
             })
         },

@@ -21,7 +21,6 @@ export default {
             // 导航栏列表
             navBarData: [
                 { name: "视频投稿", path: '/platform/upload/video' },
-                { name: "专栏投稿", path: '/platform/upload/text' },
             ]
         }
     },

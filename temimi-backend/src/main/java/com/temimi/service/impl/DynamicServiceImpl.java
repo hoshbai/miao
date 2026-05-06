@@ -12,6 +12,8 @@ import com.temimi.service.UserService;
 import com.temimi.service.UserVideoService;
 import com.temimi.service.VideoService;
 import com.temimi.service.VideoStatsService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -22,6 +24,8 @@ import java.util.stream.Collectors;
 
 @Service
 public class DynamicServiceImpl extends ServiceImpl<DynamicMapper, Dynamic> implements DynamicService {
+
+    private static final Logger logger = LoggerFactory.getLogger(DynamicServiceImpl.class);
 
     @Autowired
     private DynamicLikeMapper dynamicLikeMapper;
@@ -167,8 +171,8 @@ public class DynamicServiceImpl extends ServiceImpl<DynamicMapper, Dynamic> impl
         QueryWrapper<Dynamic> queryWrapper = new QueryWrapper<>();
         queryWrapper.eq("uid", uid)
                    .eq("vid", vid)
-                   .eq("type", 5)  // 投稿视频类型
-                   .ne("status", 2);  // 非删除状态
+                   .eq("type", 5)
+                   .eq("status", 0);  // 只查询正常状态的动态
         
         Dynamic existing = this.getOne(queryWrapper);
         if (existing != null) {
@@ -184,11 +188,12 @@ public class DynamicServiceImpl extends ServiceImpl<DynamicMapper, Dynamic> impl
         dynamic.setLove(0);
         dynamic.setCommentCount(0);
         dynamic.setForwardCount(0);
-        dynamic.setStatus(0);
+        dynamic.setStatus(0);  // 0=正常状态
         dynamic.setCreateTime(LocalDateTime.now());
         dynamic.setUpdateTime(LocalDateTime.now());
         
         this.save(dynamic);
+        logger.info("为视频 {} 创建投稿动态成功，动态ID: {}", vid, dynamic.getId());
         return dynamic;
     }
 

@@ -111,20 +111,8 @@
                         </div>
                     </template>
                 </VPopover>
-                <div class="channel-link" @click="openNewPage(`/v/life/daily`)">
-                    <span>VLOG</span>
-                </div>
                 <div class="channel-link" @click="openNewPage(`/v/life/funny`)">
                     <span>搞笑</span>
-                </div>
-                <div class="channel-link" @click="openNewPage(`/v/game/stand_alone`)">
-                    <span>单机游戏</span>
-                </div>
-                <div class="channel-link" @click="openNewPage(`/love`)">
-                    <span>公益</span>
-                </div>
-                <div class="channel-link" @click="openNewPage(`/mooc`)">
-                    <span>公开课</span>
                 </div>
                 <VPopover
                     placement="bottom"
@@ -140,61 +128,12 @@
                     </template>
                     <template #content>
                         <div class="more-channel-popover__wrap">
-                            <div class="more-channel"></div>
-                            <div class="more-channel"></div>
-                            <div class="more-channel"></div>
-                            <div class="more-channel"></div>
-                            <div class="more-channel"></div>
-                            <div class="more-channel"></div>
-                            <!-- 前面的是占位符，反正也展示不出来的 -->
-                            <div class="more-channel" v-for="(item, index) in channels.slice(2)" :key="index" @click="openNewPage(`/v/${item.mcId}`)">
-                                {{ item.mcName }}
-                            </div>
-                            <div class="more-channel" @click="openNewPage(`/v/life/daily`)">
-                                <span>VLOG</span>
-                            </div>
                             <div class="more-channel" @click="openNewPage(`/v/life/funny`)">
                                 <span>搞笑</span>
-                            </div>
-                            <div class="more-channel" @click="openNewPage(`/v/game/stand_alone`)">
-                                <span>单机游戏</span>
-                            </div>
-                            <div class="more-channel" @click="openNewPage(`/love`)">
-                                <span>公益</span>
-                            </div>
-                            <div class="more-channel" @click="openNewPage(`/mooc`)">
-                                <span>公开课</span>
                             </div>
                         </div>
                     </template>
                 </VPopover>
-            </div>
-            <!-- 右边 -->
-            <div class="channel-items__right">
-                <div class="channel-link__right" @click="openNewPage(`/read/home`)">
-                    <i class="iconfont icon-zhuanlan"></i>
-                    <span>专栏</span>
-                </div>
-                <div class="channel-link__right" @click="openNewPage(`/live`)">
-                    <i class="iconfont icon-zhibo"></i>
-                    <span>直播</span>
-                </div>
-                <div class="channel-link__right" @click="openNewPage(`/activity`)">
-                    <i class="iconfont icon-huodong"></i>
-                    <span>活动</span>
-                </div>
-                <div class="channel-link__right" @click="openNewPage(`/cheese`)">
-                    <i class="iconfont icon-ketang"></i>
-                    <span>课堂</span>
-                </div>
-                <div class="channel-link__right" @click="openNewPage(`/community`)">
-                    <i class="iconfont icon-gonggao"></i>
-                    <span>社区中心</span>
-                </div>
-                <div class="channel-link__right" @click="openNewPage(`/song`)">
-                    <i class="iconfont icon-xinge"></i>
-                    <span>新歌热榜</span>
-                </div>
             </div>
         </div>
     </div>
@@ -443,7 +382,6 @@
     grid-column: span 4;    /* 元素应该跨越4个网格列 */
     grid-gap: 10px;     /* 子元素之间的间隔 */
     grid-template-rows: repeat(2,1fr);      /* 有两行，每行的高度是 1fr，表示等分可用高度 */
-    border-right: 1px solid var(--line_regular);
 }
 
 @media (max-width: 1366.9px) {
@@ -665,85 +603,6 @@
 @media (min-width: 2200px) {
     .more-channel-popover__wrap>* {
         display: none !important;   /* 全部隐藏 */
-    }
-}
-
-.channel-items__right {
-    grid-column: span 1;
-    grid-row-gap: 10px;
-    grid-auto-flow: column;
-    display: grid;
-    grid-template-rows: repeat(2,1fr);
-    flex-shrink: 0;
-}
-
-@media (max-width: 1099.9px) {
-    .channel-items__right {
-        width: 210px;
-    }
-}
-
-@media (min-width: 1100px) and (max-width: 1366.9px) {
-    .channel-items__right {
-        width: 230px;
-    }
-}
-
-@media (min-width: 1367px) and (max-width: 1700.9px) {
-    .channel-items__right {
-        width: 240px;
-    }
-}
-
-@media (min-width: 1701px) {
-    .channel-items__right {
-        width: 258px;
-    }
-}
-
-.channel-link__right {
-    letter-spacing: 2px;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    width: 100%;
-    height: 100%;
-    color: var(--text2);
-    text-align: center;
-    font-weight: 400;
-    transition: color .3s;
-    cursor: pointer;
-}
-
-.channel-link__right:hover {
-    color: var(--brand_pink);
-}
-
-@media (max-width: 1366.9px) {
-    .channel-link__right {
-        font-size: 13px;
-        height: 28px;
-    }
-}
-
-@media (min-width: 1367px) and (max-width: 1700.9px) {
-    .channel-link__right {
-        font-size: 14px;
-        height: 28px;
-    }
-}
-
-@media (min-width: 1701px) and (max-width: 2199.9px) {
-    .channel-link__right {
-        font-size: 14px;
-        height: 32px;
-    }
-}
-
-@media (min-width: 2200px) {
-    .channel-link__right {
-        font-size: 15px;
-        height: 32px;
     }
 }
 </style>

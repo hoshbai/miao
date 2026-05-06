@@ -12,7 +12,6 @@
                                 <a :href="`/space/${item.uid}`" target="_blank" class="user-name" :title="item.nickname">
                                     {{ item.nickname }}
                                 </a>
-                                <VLevel class="level" :level="handleLevel(item.exp)" :size="16"></VLevel>
                             </h2>
                             <p class="card-center">
                                 {{ handleNum(item.fansCount) }}粉丝 · {{ handleNum(item.videoCount) }}个视频
@@ -43,15 +42,13 @@
 
 <script>
 import VAvatar from '@/components/common/VAvatar.vue';
-import VLevel from '@/components/common/UserCard/VLevel.vue';
-import { handleNum, handleLevel } from '@/utils/utils.js';
+import { handleNum } from '@/utils/utils.js';
 import { useSearchStore } from '@/stores/search';
 
 export default {
     name: "SearchUser",
     components: {
         VAvatar,
-        VLevel,
     },
     data() {
         return {
@@ -87,11 +84,6 @@ export default {
         pageChange(page) {
             this.page = page;
             this.searchUsers();
-        },
-
-        // 计算用户等级
-        handleLevel(exp) {
-            return handleLevel(exp);
         },
 
         // 处理大于一万的数字

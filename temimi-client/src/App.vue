@@ -3,7 +3,9 @@
         <router-view></router-view>
         <div class="loading-mark" :class="isMarkShow ? 'show' : 'hide'" :style="`display: ${markDisplay};`">
             <div class="loading-box">
-                <img src="~assets/img/loading.gif" alt="">
+                <!-- 暂时注释掉loading.gif -->
+                <!-- <img src="~assets/img/loading.gif" alt=""> -->
+                <div class="loading-text">加载中...</div>
             </div>
         </div>
     </div>
@@ -235,6 +237,12 @@ export default {
 .loading-box img {
     max-height: 33vh;
     max-width: 33vw;
+}
+
+.loading-text {
+    font-size: 18px;
+    color: #fff;
+    font-weight: 500;
 }
 
 .hide {

@@ -65,7 +65,7 @@ export default {
         category: {
             type: Array,
             default() {
-                return [{id: "anime", name: "番剧"}, {id: "finish", name: "完结动画"}];
+                return [{id: "life", name: "生活"}, {id: "funny", name: "搞笑"}];
             }
         }
     },

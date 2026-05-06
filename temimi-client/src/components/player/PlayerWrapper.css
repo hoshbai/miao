@@ -1,0 +1,487 @@
+.player-wrap {
+    position: relative;
+}
+
+.player-placeholder {
+    position: absolute;
+    display: flex;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    box-shadow: 0 0 8px var(--bg3);
+}
+
+.player-placeholder-top {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    background-color: #000;
+}
+
+.player-placeholder-bottom {
+    position: relative;
+    display: flex;
+    height: 46px;
+    align-items: center;
+    padding: 0 12px;
+    background: var(--bg1);
+}
+
+.player-placeholder-bottom-left {
+    margin-right: 10px;
+    width: 176px;
+    height: 22px;
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+.player-placeholder-bottom-right {
+    height: 22px;
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+.player {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.player-primary-area {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    height: 100%;
+    width: 100%;
+}
+
+.player-video-area {
+    background-color: #000;
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.player-video-area[data-ctrl-hidden=true] {
+    cursor: none;
+}
+
+.player-video-area * {
+    user-select: none;
+}
+
+.player-video-perch {
+    align-items: center;
+    display: flex;
+    flex: none;
+    height: 100%;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.player-video-wrap {
+    box-sizing: border-box;
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+.player-video-wrap video {
+    display: block;
+    height: 100%;
+    margin: auto;
+    width: 100%;
+}
+
+.player-row-dm-wrap {
+    cursor: pointer;
+    height: 100%;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    user-select: none;
+    width: 100%;
+    z-index: 11;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.dm {
+    position: absolute;
+    white-space: nowrap;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    opacity: var(--opacity, 1);
+    font-size: var(--fontSize, 25px);
+    color: var(--color, #fff);
+}
+
+.dm.roll {
+    top: var(--top, 0);
+    transform: translateX(var(--offset, 0));
+    animation: roll var(--duration, 5s) linear forwards;
+}
+
+.dm.center {
+    top: var(--top, auto);
+    bottom: var(--bottom, auto);
+    left: 50%;
+    transform: translateX(-50%);
+    animation: center var(--duration, 4s) linear forwards;
+}
+
+@keyframes roll {
+    from { transform: translateX(var(--offset, 0)); }
+    to { transform: translateX(var(--translateX, -100%)); }
+}
+
+@keyframes center {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+.state-paused .player-state {
+    bottom: 62px;
+    pointer-events: none;
+    position: absolute;
+    right: 34px;
+    z-index: 48;
+}
+
+.state-buff .player-state {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 48;
+}
+
+.player-state-buff-icon, .player-state-buff-text, .player-state-play {
+    display: none;
+}
+
+.state-paused .player-state-play {
+    background: url(~assets/img/play.svg) 50% no-repeat;
+    display: block;
+    height: 64px;
+    width: 64px;
+}
+
+.state-buff .player-state-buff-icon {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.state-buff .player-state-buff-text {
+    color: #fff;
+    display: block;
+    font-size: 14px;
+    line-height: 1;
+    margin-top: 8px;
+    text-shadow: 0 1px 2px rgba(0,0,0,.7);
+}
+
+.player-loading-panel {
+    background-color: #000;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 57;
+}
+
+.player-masking {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 58;
+}
+
+.player-top-wrap {
+    color: #fff;
+    display: flex;
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    transition: all .2s ease-in-out;
+    width: 100%;
+    z-index: 59;
+}
+
+.player-video-area[data-ctrl-hidden=true] .player-top-wrap {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.player-video-area[data-ctrl-hidden=false] .player-top-wrap {
+    opacity: 1;
+    visibility: visible;
+}
+
+.player-top-left {
+    left: 12px;
+    margin-top: 18px;
+    position: absolute;
+}
+
+.player-title {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    margin: 0 0 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.player-video-area[data-screen=normal] .player-title {
+    display: none;
+}
+
+.player-follow {
+    align-items: center;
+    background-color: rgba(0,0,0,.4);
+    border-radius: 26px;
+    cursor: pointer;
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+    height: 32px;
+    line-height: 32px;
+    margin-bottom: 8px;
+    pointer-events: all;
+    text-align: center;
+    width: 89px;
+}
+
+.player-follow:hover {
+    background-color: rgba(0,0,0,.6);
+}
+
+.player-follow-face {
+    border-radius: 50%;
+    flex: none;
+    height: 24px;
+    margin-left: 4px;
+    width: 24px;
+}
+
+.player-follow-text {
+    flex: none;
+    margin-left: 5px;
+}
+
+.player-sending-area {
+    display: flex;
+    height: 46px;
+    align-items: center;
+    padding: 0 12px;
+    background: var(--bg1);
+}
+
+.player-video-info {
+    margin-right: 10px;
+}
+
+.player-video-info-text {
+    font-size: 12px;
+    color: var(--text3);
+}
+
+.player-dm-root {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.player-dm-switch {
+    cursor: pointer;
+    width: 44px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player-dm-switch .icon {
+    width: 28px;
+    height: 28px;
+    color: #999;
+}
+
+.player-dm-switch:hover .icon {
+    color: #fff;
+}
+
+.player-dm-inputbar {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.player-video-inputbar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.player-video-inputbar-wrap .el-input {
+    flex: 1;
+}
+
+.player-dm-btn-send {
+    padding: 0 16px;
+    height: 28px;
+    line-height: 28px;
+    background: #00a1d6;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.player-dm-btn-send:hover {
+    background: #00b5e5;
+}
+
+.player-sending-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.player-control-wrap {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 75;
+}
+
+.player-control-mask {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    bottom: 0;
+    height: 44px;
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+}
+
+.player-control-entity {
+    padding: 0 12px 8px;
+}
+
+.player-control-top {
+    bottom: 44px;
+    left: 0;
+    position: absolute;
+    right: 0;
+}
+
+.player-control-bottom {
+    display: flex;
+    height: 35px;
+    justify-content: space-between;
+    line-height: 22px;
+    margin-top: 30px;
+}
+
+.player-ctrl-btn {
+    fill: #fff;
+    color: #fff;
+    font-size: 0;
+    height: 22px;
+    line-height: 22px;
+    position: relative;
+    text-align: center;
+    width: 36px;
+    z-index: 2;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.player-ctrl-btn:hover {
+    opacity: 1;
+}
+
+.player-ctrl-time {
+    font-size: 12px;
+    margin-right: 10px;
+    min-width: 90px;
+}
+
+.player-ctrl-time-label {
+    height: 100%;
+    position: absolute;
+    text-align: center;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.player-ctrl-time-divide {
+    padding: 0 4px;
+}
+
+.player-control-bottom-left {
+    display: inline-flex;
+    flex: none;
+}
+
+.player-control-bottom-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.player-shadow-progress-area {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    z-index: 70;
+}
+
+.player-progress-schedule {
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.player-progress-schedule-buffer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.4);
+    transform-origin: left;
+}
+
+.player-progress-schedule-current {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background: #00a1d6;
+    transform-origin: left;
+}

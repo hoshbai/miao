@@ -165,7 +165,7 @@
 
 
 <script>
-import { getUserDynamics, publishDynamic, toggleDynamicLike, deleteDynamic } from '@/api/dynamic'
+import { getUserDynamics, publishDynamic, toggleDynamicLike } from '@/api/dynamic'
 import videoApi from '@/api/video'
 import commentApi from '@/api/comment'
 import { useUserStore } from '@/stores/user'
@@ -323,8 +323,7 @@ export default {
         goToVideo(vid) {
             window.open(`/video/${vid}`, '_blank')
         },
-        handleCommentLike(comment) {
-            // 评论点赞逻辑
+        handleCommentLike() {
         },
         openPublishModal() {
             if (!this.userStore.isLogin) {
